@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "repo": "evan8686/drive-time-radio-config",
   "source": "upload.xlsx Sheet1, 12 stations",
   "stations_url": "https://raw.githubusercontent.com/evan8686/drive-time-radio-config/main/radio/stations.json",
-  "logo_base_url": ""https://cdn.jsdelivr.net/gh/evan8686/drive-time-radio-config@main/logo/"",
+  "logo_base_url": "https://cdn.jsdelivr.net/gh/evan8686/drive-time-radio-config@main/logo/",
   "logo_dir_relative_to_this_file": "../logo",
   "notes": [
     "logo 字段只填文件名。logo 实际放在仓库的 logo/ 目录，App 按 logo_base_url + logo 拼出完整地址，或按相对路径 ../logo/<文件名> 解析。本文件预定放在仓库的 radio/ 目录（radio/stations.json），该目录目前只有 .gitkeep。",
@@ -167,7 +167,7 @@
       "genre": "流行音乐",
       "timezone": "Asia/Kuala_Lumpur",
       "logo": "AstroMyFM.png",
-      "stream_url": "https://n02-us1.rcs.revma.com/hc3unrtbv4uvv/hls.m3u8?rj-ttl=5&rj-tok=AAABohPU1xcAgKa4FqdF0QLO2w",
+      "stream_url": "https://stream.rcs.revma.com/hc3unrtbv4uvv/hls.m3u8",
       "stream_kind": "token_hls",
       "default_program": "MY FM 好玩",
       "default_now_playing": "No info 未获取曲目信息",
@@ -184,7 +184,7 @@
       "genre": "流行音乐",
       "timezone": "Asia/Kuala_Lumpur",
       "logo": "AstroMelody.png",
-      "stream_url": "https://n03-us2.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8?rj-ttl=5&rj-tok=AAABohPkRGgAss53b0vTzAuQ_Q",
+      "stream_url": "https://n03-us2.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8",
       "stream_kind": "token_hls",
       "default_program": "强打好歌，强大资讯",
       "default_now_playing": "No info 未获取曲目信息",
@@ -201,28 +201,113 @@
       "genre": "流行音乐",
       "timezone": "Asia/Kuala_Lumpur",
       "logo": "AstroGoxuan.png",
-      "stream_url": "https://n02-us2.rcs.revma.com/xt9nhzsbv4uvv/hls.m3u8?rj-ttl=5&rj-tok=AAABohPjxycALNAk6XLlpzMarA",
+      "stream_url": "https://n02-us2.rcs.revma.com/xt9nhzsbv4uvv/hls.m3u8",
       "stream_kind": "token_hls",
       "default_program": "Be Your Own Trend",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://goxuan.com.my/schedule-goxuan"
     },
     {
-      "id": "hitfm",
-      "name": "HitFM",
+      "id": "bbcr1",
+      "name": "BBC Radio 1",
       "categories": [
         "音乐",
-        "华语"
+        "外语"
+      ],
+      "region": "英国",
+      "genre": "流行音乐",
+      "timezone": "Europe/London",
+      "logo": "BBC_Radio_1.png",
+      "stream_url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/dash/nonuk/pc_hd_abr_v2/aks/bbc_radio_one.mpd",
+      "stream_kind": "dash",
+      "default_program": "The biggest new pop and all-day vibes.",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.bbc.co.uk/schedules/p00fzl86"
+    },
+    {
+      "id": "icrt",
+      "name": "ICRT",
+      "categories": [
+        "音乐",
+        "外语"
       ],
       "region": "台湾地区",
       "genre": "流行音乐",
       "timezone": "Asia/Taipei",
-      "logo": "HitFMTW.png",
-      "stream_url": "https://hitoradio-ott2b2.cdn.hinet.net/ott2b2-hitoradio/n1077/playlist.m3u8?token=<redacted>&expires=1795651108",
-      "stream_kind": "token_hls",
-      "default_program": "只想听音乐",
+      "logo": "ICRT.png",
+      "stream_url": "https://n03-us1.rcs.revma.com/nkdfurztxp3vv?rj-ttl=5&rj-tok=AAABojL0btkAmfNIRym8XQCuIA",
+      "stream_kind": "token_url",
+      "default_program": "International Community Radio Taipei",
       "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://www.hitoradio.com/newweb/schedule.php"
+      "schedule_url": "https://www.icrt.com.tw/schedule.php"
+    },
+    {
+      "id": "capitaluk",
+      "name": "CAPITAL UK",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "英国",
+      "genre": "流行音乐",
+      "timezone": "Europe/London",
+      "logo": "CapitalFM.png",
+      "stream_url": "https://media-ssl.musicradio.com/CapitalUK",
+      "stream_kind": "direct_aac",
+      "default_program": "The UK's No.1 Hit Music Station",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.capitalfm.com/digital/radio/schedule/"
+    },
+    {
+      "id": "wish1075",
+      "name": "Wish 107.5",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "菲律宾",
+      "genre": "流行音乐",
+      "timezone": "Asia/Manila",
+      "logo": "Wish1075.png",
+      "stream_url": "https://radio.wish1075.com/web/stream/wish.m3u8",
+      "stream_kind": "token_hls",
+      "default_program": "Treat yourself to good music",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.wish1075.com/shows"
+    },
+    {
+      "id": "loveradio",
+      "name": "Love Radio",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "菲律宾",
+      "genre": "流行音乐",
+      "timezone": "Asia/Manila",
+      "logo": "LoveRadioPH.png",
+      "stream_url": "https://azura.loveradio.com.ph/listen/love_radio_manila/radio.mp3",
+      "stream_kind": "direct_mp3",
+      "default_program": "Love Radio 90.7 Manila",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://phtvradiosked.wordpress.com/2026/08/10/90-7-love-radio-sked-2026-present/"
+    },
+    {
+      "id": "kiisfm",
+      "name": "KIIS FM",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "美国",
+      "genre": "流行音乐",
+      "timezone": "America/Los_Angeles",
+      "logo": "KIISFM.png",
+      "stream_url": "http://stream.revma.ihrhls.com/zc185",
+      "stream_kind": "direct_aac",
+      "default_program": "LA's #1 Hit Music Radio Station",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://kiisfm.iheart.com/schedule/"
     }
   ]
 }
