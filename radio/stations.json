@@ -271,8 +271,8 @@
       "logo": "Wish1075.png",
       "stream_url": "https://radio.wish1075.com/web/stream/wish.m3u8",
       "stream_kind": "hls",
-      "referer": "https://www.wish1075.com/"
-      "default_program": "Treat yourself to good music!",
+      "referer": "https://www.wish1075.com/",
+      "default_program": "Treat yourself to good music",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.wish1075.com/shows"
     },
