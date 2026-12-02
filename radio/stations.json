@@ -218,8 +218,8 @@
       "genre": "流行音乐",
       "timezone": "Europe/London",
       "logo": "BBC_Radio_1.png",
-      "stream_url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_one.m3u8",
-      "stream_kind": "direct_aac",
+      "stream_url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/dash/nonuk/pc_hd_abr_v2/aks/bbc_radio_one.mpd",
+      "stream_kind": "dash",
       "default_program": "The biggest new pop and all-day vibes.",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.bbc.co.uk/schedules/p00fzl86"
@@ -304,7 +304,7 @@
       "timezone": "America/Los_Angeles",
       "logo": "KIISFM.png",
       "stream_url": "http://stream.revma.ihrhls.com/zc185",
-      "stream_kind": "direct_aac",
+      "stream_kind": "token_url",
       "default_program": "LA's #1 Hit Music Radio Station",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://kiisfm.iheart.com/schedule/"
