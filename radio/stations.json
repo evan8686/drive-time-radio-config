@@ -218,8 +218,8 @@
       "genre": "流行音乐",
       "timezone": "Europe/London",
       "logo": "BBC_Radio_1.png",
-      "stream_url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/dash/nonuk/pc_hd_abr_v2/aks/bbc_radio_one.mpd",
-      "stream_kind": "dash",
+      "stream_url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=320000.norewind.m3u8",
+      "stream_kind": "hls",
       "default_program": "The biggest new pop & all-day vibes.",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.bbc.co.uk/schedules/p00fzl86"
