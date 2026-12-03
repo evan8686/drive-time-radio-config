@@ -323,7 +323,7 @@
       "logo": "Cadena100.png",
       "stream_url": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
       "stream_kind": "direct_mp3",
-      "default_program": "https://www.cadena100.es/programas",
+      "default_program": "La mejor variedad musical",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.cadena100.es/programas"
     },
