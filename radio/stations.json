@@ -235,8 +235,8 @@
       "genre": "流行音乐",
       "timezone": "Asia/Taipei",
       "logo": "ICRT.png",
-      "stream_url": "https://n03-us1.rcs.revma.com/nkdfurztxp3vv?rj-ttl=5&rj-tok=AAABojL0btkAmfNIRym8XQCuIA",
-      "stream_kind": "token_url",
+      "stream_url": "https://stream.rcs.revma.com/nkdfurztxp3vv/hls.m3u8",
+      "stream_kind": "token_hls",
       "default_program": "International Community Radio Taipei",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.icrt.com.tw/schedule.php"
