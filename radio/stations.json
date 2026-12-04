@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "repo": "evan8686/drive-time-radio-config",
   "source": "upload.xlsx Sheet1, 12 stations",
   "stations_url": "https://raw.githubusercontent.com/evan8686/drive-time-radio-config/main/radio/stations.json",
@@ -32,7 +32,7 @@
       "timezone": "Asia/Singapore",
       "logo": "MediacorpYes933.png",
       "stream_url": "https://22903.live.streamtheworld.com/MP3_YES933_SC",
-      "stream_kind": "direct_mp3",
+      "stream_kind": "direct_aac",
       "default_program": "顶尖流行音乐电台",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.melisten.sg/radio/yes-933/schedule"
@@ -235,8 +235,8 @@
       "genre": "流行音乐",
       "timezone": "Asia/Taipei",
       "logo": "ICRT.png",
-      "stream_url": "https://stream.rcs.revma.com/nkdfurztxp3vv/hls.m3u8",
-      "stream_kind": "token_hls",
+      "stream_url": "https://n03-us1.rcs.revma.com/nkdfurztxp3vv?rj-ttl=5&rj-tok=AAABojL0btkAmfNIRym8XQCuIA",
+      "stream_kind": "token_url",
       "default_program": "International Community Radio Taipei",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.icrt.com.tw/schedule.php"
@@ -323,7 +323,7 @@
       "logo": "Cadena100.png",
       "stream_url": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
       "stream_kind": "direct_mp3",
-      "default_program": "La mejor variedad musical",
+      "default_program": "",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.cadena100.es/programas"
     },
@@ -355,7 +355,7 @@
       "genre": "流行音乐",
       "timezone": "America/New_York",
       "logo": "Z100.png",
-      "stream_url": "https://stream.revma.ihrhls.com/zc1469",
+      "stream_url": "http://stream.revma.ihrhls.com/zc1469",
       "stream_kind": "token_url",
       "default_program": "New York's #1 Hit Music Station",
       "default_now_playing": "No info 未获取曲目信息",
@@ -369,7 +369,7 @@
         "新闻"
       ],
       "region": "中国",
-      "genre": "流行音乐",
+      "genre": "新闻资讯",
       "timezone": "Asia/Shanghai",
       "logo": "CNRNatinal.png",
       "stream_url": "https://ytcast2.radio.cn/110/radios/40639/index_40639.m3u8?type=1&key=c8b017830c7cc11800a8670c72d9d2a4&time=6b10ae24",
@@ -394,6 +394,159 @@
       "default_program": "我要我的音乐",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": null
+    },
+    {
+      "id": "los40",
+      "name": "LOS 40",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "西班牙",
+      "genre": "流行音乐",
+      "timezone": "Europe/Madrid",
+      "logo": "Los_40.png",
+      "stream_url": "https://29346.live.streamtheworld.com/LOS40AAC.aac",
+      "stream_kind": "direct_aac",
+      "default_program": "Todos los éxitos",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://los40.com/los40/programacion/"
+    },
+    {
+      "id": "metroinfo",
+      "name": "新城知讯台",
+      "categories": [
+        "音乐",
+        "华语"
+      ],
+      "region": "香港地区",
+      "genre": "流行音乐",
+      "timezone": "Asia/Hong_Kong",
+      "logo": "Metro_Info.png",
+      "stream_url": "https://1603884249.rsc.cdn77.org/1603884249/index.m3u8",
+      "stream_kind": "token_hls",
+      "default_program": "沿途有我 陪您一起过",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.metroradio.com.hk/MetroInfo/Program/Schedule/Default2024.aspx#"
+    },
+    {
+      "id": "metrofinance",
+      "name": "新城财经台",
+      "categories": [
+        "新闻",
+        "华语"
+      ],
+      "region": "香港地区",
+      "genre": "新闻资讯",
+      "timezone": "Asia/Hong_Kong",
+      "logo": "Metro_Finance.png",
+      "stream_url": "https://1716664847.rsc.cdn77.org/1716664847/index.m3u8",
+      "stream_kind": "token_hls",
+      "default_program": "一路理财 一路生活",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.metroradio.com.hk/MetroFinance/Multimedia/ProgramTimeTable2024.aspx#"
+    },
+    {
+      "id": "rthk1",
+      "name": "香港电台第1台",
+      "categories": [
+        "华语",
+        "新闻"
+      ],
+      "region": "香港地区",
+      "genre": "新闻资讯",
+      "timezone": "Asia/Hong_Kong",
+      "logo": "RTHK_Radio_1.png",
+      "stream_url": "https://stm.rthk.hk/radio1",
+      "stream_kind": "direct_mp3",
+      "default_program": "以市民心为心 以天下事为事",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.rthk.hk/radio/radio1"
+    },
+    {
+      "id": "rthk2",
+      "name": "香港电台第2台",
+      "categories": [
+        "华语",
+        "音乐"
+      ],
+      "region": "香港地区",
+      "genre": "流行音乐",
+      "timezone": "Asia/Hong_Kong",
+      "logo": "RTHK_Radio_2.png",
+      "stream_url": "https://stm.rthk.hk/radio2",
+      "stream_kind": "direct_mp3",
+      "default_program": "有音乐 有快乐",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.rthk.hk/radio/radio2"
+    },
+    {
+      "id": "bccnews",
+      "name": "中广新闻网",
+      "categories": [
+        "华语",
+        "新闻"
+      ],
+      "region": "台湾地区",
+      "genre": "新闻资讯",
+      "timezone": "Asia/Taipei",
+      "logo": "BCC_News.png",
+      "stream_url": "https://stream.rcs.revma.com/fgtx07f3qtzuv",
+      "stream_kind": "token_url",
+      "default_program": "新闻快又广",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.bcc.com.tw/news_program.asp#.YVU5tbgzaUk"
+    },
+    {
+      "id": "bccpop",
+      "name": "中广流行网",
+      "categories": [
+        "华语",
+        "音乐"
+      ],
+      "region": "台湾地区",
+      "genre": "流行音乐",
+      "timezone": "Asia/Taipei",
+      "logo": "BCC_POP.png",
+      "stream_url": "https://stream.rcs.revma.com/s1zttsg3qtzuv",
+      "stream_kind": "token_url",
+      "default_program": "i like 103 I like radio",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.bcc.com.tw/news2_list.asp"
+    },
+    {
+      "id": "asiafmtw",
+      "name": "台湾亚洲电台",
+      "categories": [
+        "音乐",
+        "华语"
+      ],
+      "region": "台湾地区",
+      "genre": "流行音乐",
+      "timezone": "Asia/Taipei",
+      "logo": "AsiaFM927TW.png",
+      "stream_url": "https://stream.rcs.revma.com/xpgtqc74hv8uv",
+      "stream_kind": "token_url",
+      "default_program": "最摇摆娱乐台",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.asiafm.com.tw/program/"
+    },
+    {
+      "id": "uforadio",
+      "name": "飞碟电台",
+      "categories": [
+        "华语",
+        "新闻"
+      ],
+      "region": "台湾地区",
+      "genre": "新闻资讯",
+      "timezone": "Asia/Taipei",
+      "logo": "UFO_Radio.png",
+      "stream_url": "https://stream.rcs.revma.com/em90w4aeewzuv",
+      "stream_kind": "token_url",
+      "default_program": "空中的梦想家就爱电你UFO",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.uforadio.com.tw/schedule"
     }
   ]
 }
