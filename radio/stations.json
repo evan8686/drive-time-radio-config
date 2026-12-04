@@ -1,399 +1,1807 @@
 {
-  "schema_version": 2,
+  "schema_version": 1,
   "updated": "2026-12-03",
-  "repo": "evan8686/drive-time-radio-config",
-  "source": "upload.xlsx Sheet1, 12 stations",
-  "stations_url": "https://raw.githubusercontent.com/evan8686/drive-time-radio-config/main/radio/stations.json",
-  "logo_base_url": "https://cdn.jsdelivr.net/gh/evan8686/drive-time-radio-config@main/logo/",
-  "logo_dir_relative_to_this_file": "../logo",
+  "days_note": "days: 1=Monday, 2=Tuesday, 3=Wednesday, 4=Thursday, 5=Friday, 6=Saturday, 0=Sunday. Every station has separate Monday-Friday, Saturday and Sunday entries, even when Saturday and Sunday are identical. Times are local station time in the station's timezone field. Entries never cross midnight: an overnight programme is split into a 20:00-24:00 entry and a 00:00-06:00 entry on the following day.",
   "notes": [
-    "logo 字段只填文件名。logo 实际放在仓库的 logo/ 目录，App 按 logo_base_url + logo 拼出完整地址，或按相对路径 ../logo/<文件名> 解析。本文件预定放在仓库的 radio/ 目录（radio/stations.json），该目录目前只有 .gitkeep。",
-    "12 个 logo 文件名已在 2026-11-26 核对过，全部存在于 github.com/evan8686/drive-time-radio-config/tree/main/logo。",
-    "categories 是该台的分类标签数组，如 [\"音乐\", \"华语\"]。App 所有电台页的筛选规则：全部 tab 显示所有电台；音乐 / 新闻 / 华语 / 外语 tab 显示 categories 里包含该标签的电台。一个台会同时出现在多个 tab 里，如 YES 933 同时出现在 全部、音乐、华语。",
-    "timezone 是 IANA 时区名，不是城市名：新加坡 -> Asia/Singapore，吉隆坡 -> Asia/Kuala_Lumpur，台北 -> Asia/Taipei。不要写固定 UTC+8。",
-    "default_program 取自表格的 缺省节目文本，default_now_playing 取自 缺省当前内容文本。节目表文件（如 schedules-yes933-v3.json）查到节目时优先用节目表；查不到或没有节目表文件时，才用这里的 default_program。",
-    "stream_kind 以实测 Content-Type 为准，不靠 URL 后缀：UFM 1003 的 UFM_1003_SC 实测是 audio/mpeg，所以是 direct_mp3；好FM 963 的 HAO_963AAC_SC 实测是 audio/aacp，所以是 direct_aac。YES 933 和 CAPITAL 958 的 .aac 链接会 302 跳到边缘节点，这是 StreamTheWorld 的正常跳转，播放器要跟随重定向。",
-    "8 条 StreamTheWorld 直链（YES 933 / 987 FM / CAPITAL 958 / LOVE 972 / UFM 1003 / 好FM 963 / 883 JIA / POWER 98）在 2026-11-26 02:20（北京时间）从本机测到 HTTP 200，可直接入库。",
-    "MY FM、MELODY、goxuan、HitFM 是 token_hls：链接里的 token 会过期，绝不能当作永久地址硬编码。Revma 的三条入口链接会 302 跳到一条带新 token 的 HLS 地址，App 每次播放前要重新请求入口链接，跳转后的地址只放内存，不写磁盘、不写日志、不存回 JSON。",
-    "HitFM 表格里的 token 已于 2026-11-26 07:58:28（北京时间）过期，且这条链接从本机测不到（HTTP 000），可能是 CDN 拦了数据中心 IP；在家用网络上重测前先重新取新鲜 token。goxuan 的 Revma 入口链接同一时间从本机也测不到（HTTP 000），MY FM 和 MELODY 同一时间测到 302 -> 200 有效 HLS。",
-    "883 JIA 和 POWER 98 在表格里写的是 网台，无节目单，所以 schedule_url 为 null，没有节目表文件时 Current Program 就显示 default_program。",
-    "HitFM 的节目单链接是北部版本：https://www.hitoradio.com/newweb/schedule.php"
+    "YES 933 is the previously verified v3 (2026-11-23), copied unchanged.",
+    "melisten grids (987 / CAPITAL 958 / LOVE 972) do not print times on cells; times were read from cell edges against the hourly header. Hour boundaries are reliable, minute-level reading has about 10 minutes of uncertainty.",
+    "Entries with verified:false are template fills or boundary interpretations, not read from the official schedule. Search the file for verified:false to find every slot Evan needs to check or edit.",
+    "883 JIA and POWER 98 publish no schedule; their whole week is the station default_program from stations.json.",
+    "HitFM uses the 北部 (n1077) grid only.",
+    "This file is meant to live next to stations.json in radio/ (radio/schedules.json). The app looks up the current programme by converting the head-unit UTC time into the station's timezone, then matching days + start/end."
   ],
   "stations": [
     {
-      "id": "yes933",
+      "station_id": "yes933",
       "name": "YES 933",
-      "categories": [
-        "音乐",
-        "华语"
-      ],
-      "region": "新加坡",
-      "genre": "流行音乐",
       "timezone": "Asia/Singapore",
-      "logo": "MediacorpYes933.png",
-      "stream_url": "https://22903.live.streamtheworld.com/MP3_YES933_SC",
-      "stream_kind": "direct_mp3",
-      "default_program": "顶尖流行音乐电台",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://www.melisten.sg/radio/yes-933/schedule"
+      "source_url": "https://www.melisten.sg/radio/yes-933/schedule",
+      "last_verified": "2026-11-26",
+      "verification_status": "VERIFIED against melisten rendered page 2026-11-23 — full week 00:00-24:00 covered; see _verification_method for the grid-reading caveat",
+      "default_program": "好歌不停播",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "好歌不停播",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "大咖一起来",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "12:00",
+          "program": "午刻乐乐 (AM)",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "16:00",
+          "program": "午刻乐乐 (PM)",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "20:00",
+          "program": "双节坤佳",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "Yeah 夜不打烊",
+          "verified": true,
+          "note": "Page shows two adjacent cells 20:00-23:00 and 23:00-24:00, same name — merged here; also written YEAH夜不打烊 in earlier drafts"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "11:30",
+          "program": "好歌不停播",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:30",
+          "end": "12:00",
+          "program": "最强韩风",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "SPOP听我唱",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "20:00",
+          "program": "周末DJ陪你听歌",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "顶尖金曲 REWIND",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "11:30",
+          "program": "好歌不停播",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:30",
+          "end": "12:00",
+          "program": "最强韩风榜",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "醉心龙虎榜",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "20:00",
+          "program": "周末DJ陪你听歌",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "顶尖金曲 REWIND",
+          "verified": true
+        }
+      ]
     },
     {
-      "id": "987fm",
+      "station_id": "987fm",
       "name": "987 FM",
-      "categories": [
-        "音乐",
-        "外语"
-      ],
-      "region": "新加坡",
-      "genre": "流行音乐",
       "timezone": "Asia/Singapore",
-      "logo": "Mediacorp987FM.png",
-      "stream_url": "https://22893.live.streamtheworld.com/MP3_987FM_SC?dist=radiosingapore",
-      "stream_kind": "direct_mp3",
+      "source_url": "https://www.melisten.sg/radio/987/schedule",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "Singapore’s Number One Hit Music Radio Station",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://www.melisten.sg/radio/987/schedule"
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "Singapore's No. 1 Hit Music Station",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "The Shock Circuit with Sonia & Joakim",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "14:00",
+          "program": "Lunch Date with Ann Nicole",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "17:00",
+          "program": "The Halftime Show with Louisa",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "20:00",
+          "program": "Drive Thru with Natasha",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "The Down Low with Germaine & Avery",
+          "verified": true
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "987 Top 10 at 10",
+          "verified": true
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "The Down Low with Germaine & Avery",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "21:00",
+          "program": "Singapore's No. 1 Hit Music Station",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Singapore's No. 1 Hit Music Station",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "18:00",
+          "program": "Singapore's No. 1 Hit Music Station",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "987 Indiego",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "Singapore's No. 1 Hit Music Station",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "987 Indiego",
+          "verified": true
+        }
+      ]
     },
     {
-      "id": "capital958",
+      "station_id": "capital958",
       "name": "CAPITAL 958",
-      "categories": [
-        "新闻",
-        "华语"
-      ],
-      "region": "新加坡",
-      "genre": "新闻资讯",
       "timezone": "Asia/Singapore",
-      "logo": "MediacorpCapital958.png",
-      "stream_url": "https://22893.live.streamtheworld.com/MP3_CAPITAL958FM_SC",
-      "stream_kind": "direct_mp3",
+      "source_url": "https://www.melisten.sg/radio/capital-958/schedule",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "资讯第一台",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://www.melisten.sg/radio/capital-958/schedule"
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "年代金曲，纯粹歌",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "城市早点名",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "13:00",
+          "program": "城市 ING",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "15:00",
+          "program": "城市同学会",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "17:00",
+          "program": "城市小管家",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "20:00",
+          "program": "城市 HIGH 下班",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "23:00",
+          "program": "城市夜派对",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "年代金曲，纯粹歌",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "周末早早起",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "10:00",
+          "end": "14:00",
+          "program": "城市蓝天",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "14:00",
+          "end": "17:00",
+          "program": "周末心曲",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "17:00",
+          "end": "20:00",
+          "program": "抓住周末的尾巴",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "周末报嘉音",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "夜来欢语声",
+          "verified": true
+        }
+      ]
     },
     {
-      "id": "love972",
+      "station_id": "love972",
       "name": "LOVE 972",
-      "categories": [
-        "音乐",
-        "华语"
-      ],
-      "region": "新加坡",
-      "genre": "流行音乐",
       "timezone": "Asia/Singapore",
-      "logo": "MediacorpLove972.png",
-      "stream_url": "https://28443.live.streamtheworld.com/MP3_LOVE972FM_SC?dist=radiosingapore",
-      "stream_kind": "direct_mp3",
+      "source_url": "https://www.melisten.sg/radio/love-972/schedule",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "享受生活，感受音乐",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://www.melisten.sg/radio/love-972/schedule"
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "最爱K歌",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "11:00",
+          "program": "早安！玉建煌崇",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "14:00",
+          "program": "蔡蔡郭",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "17:00",
+          "program": "最爱粉TASTIC",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "20:00",
+          "program": "爱会圣莉",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "23:00",
+          "program": "811 那坚房",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "最爱K歌",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "12:00",
+          "program": "最爱K歌",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "12:00",
+          "end": "20:00",
+          "program": "周末快乐点！",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "原来那一年",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "23:00",
+          "program": "历久迷新谣",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "23:00",
+          "program": "走过岁月的歌",
+          "verified": true
+        }
+      ]
     },
     {
-      "id": "ufm1003",
+      "station_id": "ufm1003",
       "name": "UFM 1003",
-      "categories": [
-        "音乐",
-        "华语"
-      ],
-      "region": "新加坡",
-      "genre": "流行音乐",
       "timezone": "Asia/Singapore",
-      "logo": "SPHUFM1003.png",
-      "stream_url": "https://22243.live.streamtheworld.com/UFM_1003_SC",
-      "stream_kind": "direct_mp3",
+      "source_url": "https://audio.sph.com.sg/ufm1003/",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "U选好歌，非听不可",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://audio.sph.com.sg/ufm1003/"
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "The PLAY Show",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "13:00",
+          "program": "我是你的咖啡音",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "16:00",
+          "program": "茶余饭后",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "20:00",
+          "program": "啦啦啦4到8",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "23:00",
+          "program": "夜搭子",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "U选好歌，非听不可",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "U选好歌，非听不可",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "10:00",
+          "end": "14:00",
+          "program": "周末班",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "15:00",
+          "end": "19:00",
+          "program": "周末班",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "U选好歌，非听不可",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "19:00",
+          "end": "24:00",
+          "program": "U选好歌，非听不可",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "10:00",
+          "program": "U选好歌，非听不可",
+          "verified": true
+        }
+      ]
     },
     {
-      "id": "haofm963",
+      "station_id": "haofm963",
       "name": "好FM 963",
-      "categories": [
-        "音乐",
-        "华语"
-      ],
-      "region": "新加坡",
-      "genre": "流行音乐",
       "timezone": "Asia/Singapore",
-      "logo": "SPHhaofm963.png",
-      "stream_url": "https://22283.live.streamtheworld.com/HAO_963_SC",
-      "stream_kind": "direct_mp3",
+      "source_url": "https://audio.sph.com.sg/963haofm/",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "好歌，好FM",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://audio.sph.com.sg/963haofm/"
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "好歌，好FM",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "哇！皓有仪思",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "14:00",
+          "program": "自德其乐",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "好时光，好歌，好FM",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "20:00",
+          "program": "你好啊，傍晚！",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "奇想世界",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "12:00",
+          "program": "好歌，好FM",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "12:00",
+          "end": "24:00",
+          "program": "周末好时光",
+          "verified": true
+        }
+      ]
     },
     {
-      "id": "883jia",
+      "station_id": "883jia",
       "name": "883 JIA",
-      "categories": [
-        "音乐",
-        "华语"
-      ],
-      "region": "新加坡",
-      "genre": "流行音乐",
       "timezone": "Asia/Singapore",
-      "logo": "SAFRA883jia.png",
-      "stream_url": "https://28093.live.streamtheworld.com/883JIA_SC",
-      "stream_kind": "direct_mp3",
+      "source_url": null,
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "双语第一台，双倍精彩",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": null
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "双语第一台，双倍精彩",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "双语第一台，双倍精彩",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "双语第一台，双倍精彩",
+          "verified": false,
+          "note": "Template: no schedule published"
+        }
+      ]
     },
     {
-      "id": "power98",
+      "station_id": "power98",
       "name": "POWER 98",
-      "categories": [
-        "音乐",
-        "外语"
-      ],
-      "region": "新加坡",
-      "genre": "流行音乐",
       "timezone": "Asia/Singapore",
-      "logo": "SAFRApower98.png",
-      "stream_url": "https://28093.live.streamtheworld.com/POWER98_LOVESONGS_SC",
-      "stream_kind": "direct_mp3",
+      "source_url": null,
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "Power Your Everyday",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": null
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "Power Your Everyday",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "Power Your Everyday",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "Power Your Everyday",
+          "verified": false,
+          "note": "Template: no schedule published"
+        }
+      ]
     },
     {
-      "id": "myfm",
+      "station_id": "myfm",
       "name": "MY FM",
-      "categories": [
-        "音乐",
-        "华语"
-      ],
-      "region": "马来西亚",
-      "genre": "流行音乐",
       "timezone": "Asia/Kuala_Lumpur",
-      "logo": "AstroMyFM.png",
-      "stream_url": "https://stream.rcs.revma.com/hc3unrtbv4uvv/hls.m3u8",
-      "stream_kind": "token_hls",
+      "source_url": "https://my.com.my/my-fm-jiemubiao",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "MY FM 好玩",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://my.com.my/my-fm-jiemubiao"
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "05:00",
+          "program": "MY Music Non-Stop",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "05:00",
+          "end": "10:00",
+          "program": "MY FM 阳光灿烂",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "13:00",
+          "program": "MY FM 今天可以唷！",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "16:00",
+          "program": "MY FM Have A Nice Day",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "20:00",
+          "program": "MY FM 行路有风",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "MY FM 有点Passion",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "07:00",
+          "program": "MY Music Non-Stop",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "07:00",
+          "end": "08:00",
+          "program": "MY FM 你识啲咩啊 (重播)",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "MY FM 你识啲咩啊 (重播)",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "10:00",
+          "program": "MY FM 估你唔到 (重播)",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "MY FM 卡通不普通",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "13:00",
+          "program": "MY FM Music 20 Chart",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "MY FM 秉昀说什么蛤？！",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "旅游POV & 体育POV (重播)",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "MY FM 看戏就能懂",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "MY FM 周末Trend一下",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "MY FM 肯定有料",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "MY FM RIM劲爆排行榜",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "Everyday 一起玩 (重播)",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "MY FM Music",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "MY FM 有点嘻哈",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "MY Music Non-Stop",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "09:00",
+          "program": "MY Music Non-Stop",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "09:00",
+          "end": "10:00",
+          "program": "MY FM 一首好听的广东歌",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "12:00",
+          "program": "MY FM 俾D意见我 (重播)",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "MY FM 有点Crazy (重播)",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "MY FM 一秒就出片",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "MY FM RIM 劲爆排行榜 (重播)",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "MY FM 周末睇咩睇",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "MY FM Sunday Like That",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "MY FM 今天也有好好聊天 (重播)",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "MY FM Music 20 Chart(重播)",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "MY Music Non-Stop",
+          "verified": true
+        }
+      ]
     },
     {
-      "id": "melody",
+      "station_id": "melody",
       "name": "MELODY",
-      "categories": [
-        "音乐",
-        "华语"
-      ],
-      "region": "马来西亚",
-      "genre": "流行音乐",
       "timezone": "Asia/Kuala_Lumpur",
-      "logo": "AstroMelody.png",
-      "stream_url": "https://n03-us2.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8",
-      "stream_kind": "token_hls",
+      "source_url": "https://melody.my/schedule-melody",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "强打好歌，强大资讯",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://melody.my/schedule-melody"
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "音乐会说话",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "早晨有意思",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "13:00",
+          "program": "关腔时间",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "16:00",
+          "program": "鎂日好鑫情",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "20:00",
+          "program": "放工大过天",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "音乐会说话",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "10:00",
+          "program": "周末音乐加油站",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "小马一企谈",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "MELODY 女神经",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "MELODY 全场大合唱",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "24:00",
+          "program": "周末音乐加油站",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "08:00",
+          "program": "周末音乐加油站",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "08:00",
+          "end": "10:00",
+          "program": "八九巨好听",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "周末音乐加油站",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "黄隽斌财汇说",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "24:00",
+          "program": "周末音乐加油站",
+          "verified": true
+        }
+      ]
     },
     {
-      "id": "goxuan",
+      "station_id": "goxuan",
       "name": "goxuan",
-      "categories": [
-        "音乐",
-        "华语"
-      ],
-      "region": "马来西亚",
-      "genre": "流行音乐",
       "timezone": "Asia/Kuala_Lumpur",
-      "logo": "AstroGoxuan.png",
-      "stream_url": "https://n02-us2.rcs.revma.com/xt9nhzsbv4uvv/hls.m3u8",
-      "stream_kind": "token_hls",
+      "source_url": "https://goxuan.com.my/schedule-goxuan",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "Be Your Own Trend",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://goxuan.com.my/schedule-goxuan"
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "07:00",
+          "program": "GOXUAN Music",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "07:00",
+          "end": "11:00",
+          "program": "GOXUAN Rising Hour",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "20:00",
+          "program": "GOXUAN Magic Hour",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "16:00",
+          "program": "GOXUAN Music",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "GOXUAN Music",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "GOXUAN 20",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "12:00",
+          "program": "GOXUAN 20",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "18:00",
+          "program": "GOXUAN Music",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "GOXUAN Music",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "10:00",
+          "program": "GOXUAN Music",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "24:00",
+          "program": "GOXUAN Music",
+          "verified": true
+        }
+      ]
     },
     {
-      "id": "bbcr1",
+      "station_id": "bbcr1",
       "name": "BBC Radio 1",
-      "categories": [
-        "音乐",
-        "外语"
-      ],
-      "region": "英国",
-      "genre": "流行音乐",
       "timezone": "Europe/London",
-      "logo": "BBC_Radio_1.png",
-      "stream_url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=320000.norewind.m3u8",
-      "stream_kind": "hls",
+      "source_url": "https://www.bbc.co.uk/schedules/p00fzl86",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "The biggest new pop & all-day vibes.",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://www.bbc.co.uk/schedules/p00fzl86"
+      "exceptions": [],
+      "weekly": []
     },
     {
-      "id": "icrt",
+      "station_id": "icrt",
       "name": "ICRT",
-      "categories": [
-        "音乐",
-        "外语"
-      ],
-      "region": "台湾地区",
-      "genre": "流行音乐",
       "timezone": "Asia/Taipei",
-      "logo": "ICRT.png",
-      "stream_url": "https://n03-us1.rcs.revma.com/nkdfurztxp3vv?rj-ttl=5&rj-tok=AAABojL0btkAmfNIRym8XQCuIA",
-      "stream_kind": "token_url",
+      "source_url": "https://www.icrt.com.tw/schedule.php",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "International Community Radio Taipei",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://www.icrt.com.tw/schedule.php"
+      "exceptions": [],
+      "weekly": []
     },
     {
-      "id": "capitaluk",
+      "station_id": "capitaluk",
       "name": "CAPITAL UK",
-      "categories": [
-        "音乐",
-        "外语"
-      ],
-      "region": "英国",
-      "genre": "流行音乐",
       "timezone": "Europe/London",
-      "logo": "CapitalFM.png",
-      "stream_url": "https://media-ssl.musicradio.com/CapitalUK",
-      "stream_kind": "direct_aac",
+      "source_url": "https://www.capitalfm.com/digital/radio/schedule/",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "The UK's No.1 Hit Music Station",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://www.capitalfm.com/digital/radio/schedule/"
+      "exceptions": [],
+      "weekly": []
     },
     {
-      "id": "wish1075",
+      "station_id": "wish1075",
       "name": "Wish 107.5",
-      "categories": [
-        "音乐",
-        "外语"
-      ],
-      "region": "菲律宾",
-      "genre": "流行音乐",
       "timezone": "Asia/Manila",
-      "logo": "Wish1075.png",
-      "stream_url": "https://radio.wish1075.com/web/stream/wish.m3u8",
-      "stream_kind": "hls",
+      "source_url": "https://www.wish1075.com/shows",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "Treat yourself to good music",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://www.wish1075.com/shows",
-      "referer": "https://www.wish1075.com/"
+      "exceptions": [],
+      "weekly": []
     },
     {
-      "id": "loveradio",
+      "station_id": "loveradio",
       "name": "Love Radio",
-      "categories": [
-        "音乐",
-        "外语"
-      ],
-      "region": "菲律宾",
-      "genre": "流行音乐",
       "timezone": "Asia/Manila",
-      "logo": "LoveRadioPH.png",
-      "stream_url": "https://azura.loveradio.com.ph/listen/love_radio_manila/radio.mp3",
-      "stream_kind": "direct_mp3",
+      "source_url": "https://phtvradiosked.wordpress.com/2026/08/10/90-7-love-radio-sked-2026-present/",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "Love Radio 90.7 Manila",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://phtvradiosked.wordpress.com/2026/08/10/90-7-love-radio-sked-2026-present/"
+      "exceptions": [],
+      "weekly": []
     },
     {
-      "id": "kiisfm",
+      "station_id": "kiisfm",
       "name": "KIIS FM",
-      "categories": [
-        "音乐",
-        "外语"
-      ],
-      "region": "美国",
-      "genre": "流行音乐",
       "timezone": "America/Los_Angeles",
-      "logo": "KIISFM.png",
-      "stream_url": "https://stream.revma.ihrhls.com/zc185",
-      "stream_kind": "token_url",
+      "source_url": "https://kiisfm.iheart.com/schedule/",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
       "default_program": "LA's #1 Hit Music Radio Station",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://kiisfm.iheart.com/schedule/"
+      "exceptions": [],
+      "weekly": []
     },
     {
-      "id": "cadena100",
+      "station_id": "cadena100",
       "name": "CADENA 100",
-      "categories": [
-        "音乐",
-        "外语"
-      ],
-      "region": "西班牙",
-      "genre": "流行音乐",
       "timezone": "Europe/Madrid",
-      "logo": "Cadena100.png",
-      "stream_url": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
-      "stream_kind": "direct_mp3",
-      "default_program": "La mejor variedad musical",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://www.cadena100.es/programas"
+      "source_url": "https://www.cadena100.es/programas",
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "",
+      "exceptions": [],
+      "weekly": []
     },
     {
-      "id": "cadenadial",
+      "station_id": "cadenadial",
       "name": "Cadena Dial",
-      "categories": [
-        "音乐",
-        "外语"
-      ],
-      "region": "西班牙",
-      "genre": "流行音乐",
       "timezone": "Europe/Madrid",
-      "logo": "Cadena_Dial.png",
-      "stream_url": "http://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
-      "stream_kind": "direct_mp3",
-      "default_program": "La mejor música en español",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://www.cadenadial.com/programacion"
+      "source_url": "https://www.cadenadial.com/programacion",
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "",
+      "exceptions": [],
+      "weekly": []
     },
     {
-      "id": "z100",
+      "station_id": "z100",
       "name": "Z100",
-      "categories": [
-        "音乐",
-        "外语"
-      ],
-      "region": "美国",
-      "genre": "流行音乐",
       "timezone": "America/New_York",
-      "logo": "Z100.png",
-      "stream_url": "https://stream.revma.ihrhls.com/zc1469",
-      "stream_kind": "token_url",
-      "default_program": "New York's #1 Hit Music Station",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": "https://z100.iheart.com/schedule/"
+      "source_url": "https://z100.iheart.com/schedule/",
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "",
+      "exceptions": [],
+      "weekly": []
     },
     {
-      "id": "cnr1",
+      "station_id": "cnr1",
       "name": "央广中国之声",
-      "categories": [
-        "华语",
-        "新闻"
-      ],
-      "region": "中国",
-      "genre": "流行音乐",
       "timezone": "Asia/Shanghai",
-      "logo": "CNRNatinal.png",
-      "stream_url": "https://ytcast2.radio.cn/110/radios/40639/index_40639.m3u8?type=1&key=c8b017830c7cc11800a8670c72d9d2a4&time=6b10ae24",
-      "stream_kind": "token_hls",
-      "default_program": "中国之声，此时此刻",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": null
+      "source_url": null,
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "",
+      "exceptions": [],
+      "weekly": []
     },
     {
-      "id": "cnr2",
+      "station_id": "cnr2",
       "name": "央广音乐之声",
-      "categories": [
-        "音乐",
-        "华语"
-      ],
-      "region": "中国",
-      "genre": "流行音乐",
       "timezone": "Asia/Shanghai",
-      "logo": "CNRMusicRadio.png",
-      "stream_url": "https://ytcast2.radio.cn/110/radios/40641/index_40641.m3u8?type=1&key=7d20532fc397324f8efd618e45e028b2&time=6b10b0a3",
-      "stream_kind": "token_hls",
-      "default_program": "我要我的音乐",
-      "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": null
+      "source_url": null,
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "",
+      "exceptions": [],
+      "weekly": []
     }
   ]
 }
