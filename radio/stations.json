@@ -547,6 +547,91 @@
       "default_program": "空中的梦想家就爱电你UFO",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.uforadio.com.tw/schedule"
+    },
+    {
+      "id": "asiafmcn",
+      "name": "亚洲音乐台",
+      "categories": [
+        "音乐",
+        "华语"
+      ],
+      "region": "中国",
+      "genre": "流行音乐",
+      "timezone": "Asia/Shanghai",
+      "logo": "AsiaFMmain.png",
+      "stream_url": "http://asiafm.hk:8000/asiafm",
+      "stream_kind": "direct_aac",
+      "default_program": "亚洲音乐台",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": null
+    },
+    {
+      "id": "asiafmhd",
+      "name": "亚洲HD音乐台",
+      "categories": [
+        "音乐",
+        "华语"
+      ],
+      "region": "中国",
+      "genre": "流行音乐",
+      "timezone": "Asia/Shanghai",
+      "logo": "AsiaFMHDMusic.png",
+      "stream_url": "http://asiafm.hk:8000/asiafmhd",
+      "stream_kind": "direct_aac",
+      "default_program": "亚洲HD音乐台",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": null
+    },
+    {
+      "id": "asiafmsky",
+      "name": "亚洲天空台",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "中国",
+      "genre": "流行音乐",
+      "timezone": "Asia/Shanghai",
+      "logo": "AsiaFMSky.png",
+      "stream_url": "http://funradio.cn:8000/funradio",
+      "stream_kind": "direct_aac",
+      "default_program": "亚洲音乐天空台",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": null
+    },
+    {
+      "id": "asiafmcantopop",
+      "name": "亚洲粤语台",
+      "categories": [
+        "音乐",
+        "华语"
+      ],
+      "region": "中国",
+      "genre": "流行音乐",
+      "timezone": "Asia/Shanghai",
+      "logo": "AsiaFMCantopop.png",
+      "stream_url": "http://yyt.asiafm.net:8000/asiafm",
+      "stream_kind": "direct_aac",
+      "default_program": "亚洲粤语台",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": null
+    },
+    {
+      "id": "asiafmhot",
+      "name": "亚洲热歌台",
+      "categories": [
+        "音乐",
+        "华语"
+      ],
+      "region": "中国",
+      "genre": "流行音乐",
+      "timezone": "Asia/Shanghai",
+      "logo": "AsiaFMHits.png",
+      "stream_url": "http://hot.asiafm.net:8000/asiafm",
+      "stream_kind": "direct_aac",
+      "default_program": "亚洲热歌台",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": null
     }
   ]
 }
