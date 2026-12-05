@@ -1691,7 +1691,696 @@
       "verification_status": "",
       "default_program": "The biggest new pop & all-day vibes.",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "BBC Introducing on Radio 1",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "01:00",
+          "end": "02:30",
+          "program": "1Xtra's R&B Show with Chuckie",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "02:30",
+          "end": "03:00",
+          "program": "1Xtra's R&B Slow Jamz Mix with Chuckie",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "03:00",
+          "end": "04:00",
+          "program": "Radio 1's Chill Mix",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "04:00",
+          "end": "07:00",
+          "program": "Radio 1 Early Breakfast with Mylo and Rosie",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "07:00",
+          "end": "10:33",
+          "program": "Radio 1 Breakfast with Greg James",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "10:33",
+          "end": "13:00",
+          "program": "Charlie and Jerry",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "start": "13:00",
+          "end": "15:33",
+          "program": "Matt and Mollie",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "15:33",
+          "end": "18:00",
+          "program": "Going Home with Vick, Katie and Jamie on Radio 1",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "Radio 1's New Music Show with Jack Saunders",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "Radio 1's Future Artists with Sian Eleri",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "Radio 1's Power Down Playlist with Sian Eleri",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Radio 1's Rock Show with Daniel P Carter",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Radio 1's Rock Show with Daniel P Carter",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "BBC Introducing Rock on Radio 1",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "02:00",
+          "end": "04:00",
+          "program": "Radio 1 Anthems",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Radio 1's Indie Show",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Radio 1's Indie Show",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "Radio 1 Dance Drum & Bass Mix",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "Radio 1's Future Pop with Mollie King",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Benji B",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Benji B",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "Danny Howard's Club Mix",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "13:00",
+          "end": "15:00",
+          "program": "Matt and Mollie",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "15:00",
+          "end": "15:33",
+          "program": "Radio 1 Pop Anthems",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "Radio 1's Rave-Up with Arielle Free",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "BBC Introducing on Radio 1 Dance",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "The Residency on Radio 1 Dance",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "The Residency on Radio 1 Dance",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "Radio 1's Workout Anthems",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "Radio 1 Breakfast with Greg James",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "Radio 1 Anthems",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "11:00",
+          "end": "13:00",
+          "program": "Radio 1 Group Chat with Vicky and Charley",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "13:00",
+          "end": "15:00",
+          "program": "Sam and Danni",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "Radio 1 Dance Party Starters",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "The Official Chart on Radio 1 with Jack Saunders",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "Radio 1's Dance Party with Danny Howard",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "Radio 1's Future Dance with Sarah Story",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Pete Tong",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "Radio 1's Essential Mix",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "02:00",
+          "end": "03:00",
+          "program": "Danny Howard's Club Mix",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "03:00",
+          "end": "04:00",
+          "program": "Radio 1's Dance Anthems with Charlie Hedges",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "04:00",
+          "end": "05:00",
+          "program": "Radio 1 Dance Party Starters",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "Radio 1's Happy Anthems",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "Radio 1 Weekend Early Breakfast",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "Radio 1 Weekend Breakfast",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "13:00",
+          "end": "16:00",
+          "program": "Sam and Danni",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "19:00",
+          "program": "Radio 1's Dance Anthems with Charlie Hedges",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "Radio 1's Soundsystem Party",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "22:30",
+          "program": "Radio 1's Rap Show",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:30",
+          "end": "23:00",
+          "program": "Radio 1's Rap Mixtape",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Radio 1's Drum & Bass Show",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Radio 1 Dance Drum & Bass Mix",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "Radio 1's Classic Essential Mix",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "03:00",
+          "end": "03:30",
+          "program": "Future Dance Mix with Sarah Story",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "03:30",
+          "end": "04:00",
+          "program": "Pete Tong's Hot Mix",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "Radio 1 Pop Anthems",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:00",
+          "end": "10:32",
+          "program": "Radio 1 Weekend Breakfast",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:32",
+          "end": "13:00",
+          "program": "Radio 1 Group Chat with Vicky and Charley",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "Radio 1 00s",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "Radio 1 10s",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "Radio 1 20s",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "19:00",
+          "program": "The Official Chart: First Look on Radio 1 with Lauren Layfield",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "Radio 1's Life Hacks",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "23:00",
+          "program": "Radio 1's Chillest Show with Sian Eleri",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "BBC Introducing on Radio 1",
+          "verified": false,
+          "note": "从 BBC 官网节目表抓取，需核对"
+        }
+      ]
     },
     {
       "station_id": "icrt",
@@ -1702,7 +2391,587 @@
       "verification_status": "",
       "default_program": "International Community Radio Taipei",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1,
+            2
+          ],
+          "start": "00:00",
+          "end": "04:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "04:00",
+          "end": "06:00",
+          "program": "BBC Special",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "06:30",
+          "program": "BBC News",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:30",
+          "end": "07:00",
+          "program": "Golden Stock",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "07:00",
+          "end": "08:00",
+          "program": "ICRT Morning News",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "08:00",
+          "end": "12:00",
+          "program": "The Morning Show",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "12:30",
+          "program": "ICRT Noon News",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "start": "12:30",
+          "end": "13:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "16:00",
+          "program": "The Vibe Check with Teresa",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "Happy Hour with Addi Long-Legs",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "21:00",
+          "program": "The Jam",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "21:00",
+          "end": "21:30",
+          "program": "Star Stocks",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "21:30",
+          "end": "22:00",
+          "program": "Stock up",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Jamie Cullum Show * Repeat",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "RazzamaJazz * Repeat",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            3,
+            4
+          ],
+          "start": "02:00",
+          "end": "04:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "06:00",
+          "end": "06:30",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "12:30",
+          "end": "13:00",
+          "program": "Pacific Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "22:00",
+          "end": "22:30",
+          "program": "Pacific Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            3,
+            4
+          ],
+          "start": "22:30",
+          "end": "23:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Greatest Hits Of Music * Repeat",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Greatest Hits Of Music * Repeat",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "Anything Goes *Repeat",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "22:00",
+          "end": "22:30",
+          "program": "LA SPINZ",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Asia Pop 40 * Repeat",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Asia Pop 40 * Repeat",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "01:00",
+          "end": "04:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "Taiwan This Week",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Top of the Pops",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "08:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "TED RADIO HOUR",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "11:30",
+          "program": "Sound Body, Sound Mind",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:30",
+          "end": "13:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "13:00",
+          "end": "17:00",
+          "program": "Sweet Talk with Caitlin",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "17:00",
+          "end": "19:00",
+          "program": "Asia Pop 40",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "The Bird House with Bird Man",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "Island Rhythm",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "Party Taiwan",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "The Remix Tape",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "07:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "AsiaNation",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "12:00",
+          "program": "Greatest Hits Of Music",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "Top of the Pops * Repeat",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "13:00",
+          "end": "17:00",
+          "program": "RAW RADIO with Ron Stuart",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "Deuce Radio Show",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "RazzamaJazz",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "Jamie Cullum Show",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "Anything Goes",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "Latinos Taiwan",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "ICRT Automated Music Mix",
+          "verified": true,
+          "note": "从 ICRT 官网 SingleFile 抓取，需核对"
+        }
+      ]
     },
     {
       "station_id": "capitaluk",
@@ -1746,7 +3015,280 @@
       "verification_status": "",
       "default_program": "LA's #1 Hit Music Radio Station",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "The Vibe with Tanya & EJ",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "02:00",
+          "end": "05:00",
+          "program": "Natalia Perez",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "05:00",
+          "end": "10:00",
+          "program": "Ryan Seacrest",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "Sisanie",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "15:00",
+          "program": "Gabby Diaz",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00",
+          "program": "JoJo Wright",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "19:00",
+          "end": "24:00",
+          "program": "EJ",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "05:00",
+          "program": "Kayla",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "EJ",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Friday Night Party",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "Friday Night Party",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "02:00",
+          "end": "06:00",
+          "program": "Frankie V",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "American Top 40",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "14:00",
+          "program": "EJ",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "18:00",
+          "program": "Natalia Perez",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "22:00",
+          "program": "The Vibe with Tanya & EJ",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Saturday Night Party with Chuey Martinez",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "Saturday Night Party",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "02:00",
+          "end": "08:00",
+          "program": "Frankie V",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "08:00",
+          "end": "12:00",
+          "program": "American Top 40",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "16:00",
+          "program": "Natalia Perez",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "On The Move with Enrique Santos",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "KPOP With JoJo",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "iHeartRadio Countdown",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "The Vibe with Tanya & EJ",
+          "verified": false,
+          "note": "从 KIIS 官网节目表抓取，需核对"
+        }
+      ]
     },
     {
       "station_id": "cadena100",
@@ -1785,23 +3327,3376 @@
       "station_id": "cnr1",
       "name": "央广中国之声",
       "timezone": "Asia/Shanghai",
-      "source_url": null,
+      "source_url": "https://www.radio.cn/pc-portal/erji/radioStation.html",
       "last_verified": "2026-11-26",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "00:30",
+          "program": "档案揭秘",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "00:30",
+          "end": "01:00",
+          "program": "记录中国",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "昨日新闻重现",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "03:00",
+          "end": "04:00",
+          "program": "新闻有观点（重播）",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "04:00",
+          "end": "05:00",
+          "program": "朝花夕拾（重播）",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "云听清晨",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "06:00",
+          "end": "06:30",
+          "program": "国防时空",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "06:30",
+          "end": "07:00",
+          "program": "新闻和报纸摘要",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "07:00",
+          "end": "09:00",
+          "program": "新闻纵横",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "09:00",
+          "end": "09:30",
+          "program": "新闻和报纸摘要（重播）",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "09:30",
+          "end": "12:00",
+          "program": "新闻进行时",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "正午60分",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "13:00",
+          "end": "16:30",
+          "program": "新闻进行时",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "16:30",
+          "end": "18:30",
+          "program": "新闻晚高峰",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "18:30",
+          "end": "19:00",
+          "program": "全国新闻联播",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "新闻有观点",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "20:00",
+          "end": "20:30",
+          "program": "小喇叭",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "20:30",
+          "end": "21:00",
+          "program": "全国新闻联播（重播）",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "新闻超链接",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "决胜时刻",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "朝花夕拾",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "昨日新闻重现",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "02:00",
+          "end": "04:30",
+          "program": "检修",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "04:30",
+          "end": "05:00",
+          "program": "朝花夕拾（重播）",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        }
+      ]
     },
     {
       "station_id": "cnr2",
       "name": "央广音乐之声",
       "timezone": "Asia/Shanghai",
-      "source_url": null,
+      "source_url": "https://www.radio.cn/pc-portal/erji/radioStation.html",
       "last_verified": "2026-11-26",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "",
       "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "00:05",
+          "program": "结束曲",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "00:05",
+          "end": "05:55",
+          "program": "收播时段 无节目",
+          "verified": true,
+          "note": "非24小时频道，凌晨收播时段"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "05:55",
+          "end": "06:00",
+          "program": "开始曲",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "动听无极限",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "10:00",
+          "end": "14:00",
+          "program": "音乐好时光",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "14:00",
+          "end": "19:00",
+          "program": "热曲声飞扬",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "中国TOP排行榜",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "今宵夜未眠",
+          "verified": true,
+          "note": "从云听 SingleFile 抓取，需核对"
+        }
+      ]
+    },
+    {
+      "station_id": "los40",
+      "name": "LOS 40",
+      "timezone": "Europe/Madrid",
+      "source_url": "https://los40.com/los40/programacion/",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
+      "default_program": "Todos los éxitos",
+      "exceptions": [],
       "weekly": []
+    },
+    {
+      "station_id": "metroinfo",
+      "name": "新城知讯台",
+      "timezone": "Asia/Hong_Kong",
+      "source_url": "https://www.metroradio.com.hk/MetroInfo/Program/Schedule/Default2024.aspx#",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
+      "default_program": "沿途有我 陪您一起过",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "「哲」奏人生 [The Rhythm of Life]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            0
+          ],
+          "start": "01:00",
+          "end": "06:00",
+          "program": "只想聽音樂 [Music All Night]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "06:00",
+          "end": "08:00",
+          "program": "古典章「捷」 [Classical Tunes]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "08:00",
+          "end": "10:00",
+          "program": "銀色旅途 [Metro Silver]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "新紀元健康檔案 [Louise's Health Tips]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "關公講公關 [PR in Action]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "區區無小事 [Local Matters]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "13:00",
+          "end": "13:30",
+          "program": "寵愛您 [We Love Pets]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "13:30",
+          "end": "14:00",
+          "program": "豐味旅程 [Bon Appetit]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "我們的Z世代 [The Zoomers]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "15:00",
+          "end": "15:30",
+          "program": "邁向健康新世代 [Health Pathway]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "15:30",
+          "end": "16:00",
+          "program": "健康至有營",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "可「連」天下父母心 [Parents' Paradise]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "妙「搜」仁心 [Healing Hearts]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "那些年的歌 [The Good Old Songs]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "新手 DJ 大鳴聲 [A DJ to be]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "詩歌有 Guide [Christian Hymns]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "盡訴心中情 [Talk to Me]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "無縫音樂 [Seamless Music]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "未來理財師 [China Finance 60]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "07:00",
+          "end": "08:30",
+          "program": "財知大道 [Finance Boulevard]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "08:30",
+          "end": "11:00",
+          "program": "Hello 早晨 [Hello Goodmorning]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "13:00",
+          "program": "放飯ICU [Inspire, Cheer, Unite!]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "梨事會 [Barry's Hub]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "勁爆樂勢力 [Hit Power]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "上晒腦俱樂部 [Fandom]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "OKKOL",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "17:00",
+          "end": "19:00",
+          "program": "Ben 同 Benson 「chur」 住傾 [Ben & Benson Talk Show]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "樹窿 78 號 [The Hollow @78]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "麥華Guide [Alfred's Guide]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "沿途有我 [Tak Fun's Music Choice]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "勁爆音樂五重奏 - 說故事的人 [Music Quintet - The Storyman]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "大風吹 [The Wind Whisper]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "程尋記 [To Whom With Love]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "每天愛你多一點 [Heal the World]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "02:00",
+          "end": "06:00",
+          "program": "只想聽音樂 [Music All Night]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "中國財經60分 [China Finance 60]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "17:00",
+          "end": "19:00",
+          "program": "One Music Corner 壹角樂",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "勁爆音樂五重奏 - 是日韓風 [Music Quintet - JK-pop]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "藝遊日誌 [Artsy Zine]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "分分鐘需要戲 [Long Live Theatre]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            3,
+            5
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "勁爆音樂五重奏 - 勁爆新勢力 [Music Quintet - The New Power]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "「體」你有冇份 [Culture Club - Sports for All]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "無限定 [Knowledge Infinity]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "勁爆音樂五重奏 - 音樂後盾 [Music Quintet - Music Backstage]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "梨事會周五限定 - 我芝訂 [Barry's Hub]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "Hey sis 請發言 [Hey Sis, Let's Talk]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "混音. 樂 [The Beat Goes On]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "19:00",
+          "end": "19:30",
+          "program": "養和抗病兵工廠 [HKSH Disease-Fighting Arsenal]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "19:30",
+          "end": "20:00",
+          "program": "樹窿 78 號 [The Hollow @78]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "06:00",
+          "end": "08:00",
+          "program": "聽∣說•我愛你 [Perhaps Love]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "戲曲大世界 [Opera World]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "10:00",
+          "program": "紫昕有你 Wonderland [Purple's Wonderland]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "周末好快樂",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "智識做老闆 [Smart Boss]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "程尋記 [To Whom with Love]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "至Hit旅團",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "開心大派對 [Happy Party]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "19:00",
+          "program": "新城勁爆流行榜 [Metro Hit Charts]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "國語力 [Guo Yu Li]國語力排行榜",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "灣區聲勢力 [GBA Music Power]大灣區音樂榜",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "命運解惑師 [Life Decoder]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "「哲」奏人生 [The Rhythm of Life]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        }
+      ]
+    },
+    {
+      "station_id": "metrofinance",
+      "name": "新城财经台",
+      "timezone": "Asia/Hong_Kong",
+      "source_url": "https://www.metroradio.com.hk/MetroFinance/Multimedia/ProgramTimeTable2024.aspx#",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
+      "default_program": "一路理财 一路生活",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "原味生活館 [Original Life]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            0
+          ],
+          "start": "01:00",
+          "end": "06:00",
+          "program": "只想聽音樂 [Music All Night]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "06:00",
+          "end": "08:00",
+          "program": "聽∣說•我愛你 [Perhaps Love]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "閱讀城市 [Feel the City]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "重新睇健康 [A Healthy Look]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "關公講公關 [PR in Action]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "區區無小事 [Local Matters]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "理財通天下 [Global Wealth Eyes]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "14:30",
+          "program": "人生百味 [Fill Up Your Senses]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:30",
+          "end": "15:00",
+          "program": "磚頭事務所 [Property Affairs]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "15:00",
+          "end": "15:30",
+          "program": "品牌成功路 [SHE Choice]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "15:30",
+          "end": "16:00",
+          "program": "道指納指 Sunday Talk [Pulse of the Indexes Sunday Talk]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "財智雙打 [Wealth & Wisdom Doubled]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "灣區漫遊 [GBA Roam]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "生活無界限 [Life Unlimited]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "創智傳城 [Smart People , Smart City]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "物·玩·潮·人 [Gadget Men]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "盡訴心中情 [Talk to Me]>",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "可連天下父母心 [Parents' Paradise]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "未來理財師",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "07:00",
+          "end": "09:30",
+          "program": "財知大道 [Finance Boulevard]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "09:30",
+          "end": "12:00",
+          "program": "開市直擊 [Trading Insights]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "13:30",
+          "program": "一鍵理財 [Smart Finance Hub]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:30",
+          "end": "14:00",
+          "program": "午間新聞 [Noon Headlines]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "即市搏擊 [Strike the Market]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "揀股問盤 [Bid and Ask]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "散戶奇兵 [Stock Warriors]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "18:00",
+          "end": "18:30",
+          "program": "六點財經新聞 [News & Finance Affairs]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "18:30",
+          "end": "19:00",
+          "program": "新城補給站",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "繼續開市-師傅講港股 [Beyond Closing Time]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "體旅事務所 [Culture Sprint]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "21:00",
+          "end": "23:00",
+          "program": "道指納指話你知 [Pulse of the Indexes]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "漫生活禔案 - 歷史也流行 [Living Journey-History Never Dies]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "混音.樂 [The Beat Goes On]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "每天愛你多一點 [Heal the World]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "02:00",
+          "end": "06:00",
+          "program": "只想聽音樂 [Music All Night]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "中國財經60分 [China Finance 60]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "漫生活禔案 - 資.識.型女生 [Living Journey - Ladies In Finance]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "古典章「捷」 [Classical Tunes]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "磚頭事務所 [Property Affairs]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "漫生活禔案 - 超時空漫遊 [Living Journey - Bon Voyage]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "戲曲大世界 [Night Vibrations - Opera World]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "20:00",
+          "end": "20:30",
+          "program": "人生百味 [Fill Up Your Senses]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "20:30",
+          "end": "21:00",
+          "program": "人生百味 - 養生.養心 [Fill Up Your Senses]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "漫生活禔案 - 精神食糧補給站 [Living Journey - Body Mind & Soul]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "「體」你有冇份 [Sports for All]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "18:30",
+          "end": "19:00",
+          "program": "源頭點健康",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "關公講公關 [PR in Action]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "漫生活禔案 - 體藝文情 [Living Journey - Culture In Motion]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "新手DJ大鳴聲 [Night Vibrations - A DJ to be]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "08:00",
+          "end": "10:00",
+          "program": "人生馬拉松 [The Marathon In My Life]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "AI 進化論 [AI in Action]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "新城財金縱橫 [Financial Weekly]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "日常智庫 [Think Tank]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "13:00",
+          "end": "13:30",
+          "program": "自愈人生 [Heal From Within]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "13:30",
+          "end": "14:00",
+          "program": "周末午間新聞 [Weekend Noon Headlines]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "妙「搜」仁心 [Healing Hearts]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "新城地產街 [MetroLand]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "閱讀城市 [Feel the City]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "講錢．講故事 [Stories Behind the Money]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "銀色旅途 [Metro Silver]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "歷史也流行 [Living Journey-History Never Dies]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "23:00",
+          "program": "健康地球.人 [Fitness for All]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "恩雨同路人 [Showers of Blessing]",
+          "verified": false,
+          "note": "从新城官网 API 抓取，需核对"
+        }
+      ]
+    },
+    {
+      "station_id": "rthk1",
+      "name": "香港电台第1台",
+      "timezone": "Asia/Hong_Kong",
+      "source_url": "https://www.rthk.hk/radio/radio1",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
+      "default_program": "以市民心为心 以天下事为事",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "日出前告白",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "02:00",
+          "end": "02:30",
+          "program": "藍地球(精華版)",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "02:30",
+          "end": "03:30",
+          "program": "月光書情",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "03:30",
+          "end": "05:00",
+          "program": "大自然之聲",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "05:00",
+          "end": "06:30",
+          "program": "清晨爽利",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "06:30",
+          "end": "08:00",
+          "program": "晨早新聞天地",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "08:00",
+          "end": "10:00",
+          "program": "千禧年代",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "10:20",
+          "program": "一桶金",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:20",
+          "end": "12:00",
+          "program": "是日快樂",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "12:30",
+          "program": "午間新聞天地",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:30",
+          "end": "13:00",
+          "program": "一桶金",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "15:00",
+          "program": "精靈一點",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "港識生活館",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "16:30",
+          "program": "動力4射",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:30",
+          "end": "17:00",
+          "program": "一桶金",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "自由風自由PHONE",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "傍晚新聞天地",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "十八好時光",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "守下留情",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "22:00",
+          "end": "22:35",
+          "program": "晚間新聞天地",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "22:35",
+          "end": "24:00",
+          "program": "講東講西 (星期一至五)",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "那些年 張偉基",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "01:00",
+          "end": "01:30",
+          "program": "香港故事",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "01:30",
+          "end": "03:30",
+          "program": "CIBS人人廣播",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "星期六問責",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "09:30",
+          "program": "未來·無限",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:30",
+          "end": "10:30",
+          "program": "理財新世代",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:30",
+          "end": "12:00",
+          "program": "十萬八千里",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "12:20",
+          "program": "午間新聞天地",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:20",
+          "end": "14:00",
+          "program": "大氣候",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "五十年後",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "職場發揮",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "大城小事",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "旅遊樂園",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "18:00",
+          "end": "18:20",
+          "program": "傍晚新聞天地",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:20",
+          "end": "19:00",
+          "program": "旅遊樂園",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "一台運動會",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "20:30",
+          "program": "古今風雲人物",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:30",
+          "end": "21:00",
+          "program": "非遺尋踪",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "《我們一直都在說故事》",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "22:00",
+          "end": "22:20",
+          "program": "晚間新聞天地",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:20",
+          "end": "24:00",
+          "program": "What's Up Bro",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "我得你都得",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "02:00",
+          "end": "06:00",
+          "program": "周末午夜場",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "Beautiful Sunday",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:00",
+          "end": "07:30",
+          "program": "英式英語一分鐘 with 蕭叔叔(精華版)",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:30",
+          "end": "08:00",
+          "program": "一分鐘閱讀(精華版)",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "08:00",
+          "end": "08:10",
+          "program": "晨早新聞天地",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "08:10",
+          "end": "10:00",
+          "program": "舊日的足跡",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "12:00",
+          "program": "講東講西 - 週日版",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "12:15",
+          "program": "午間新聞天地",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:15",
+          "end": "13:00",
+          "program": "中國復刻與新潮",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "非常人物生活雜誌",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "管理新思維",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "太陽底下新鮮事",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:20",
+          "end": "20:00",
+          "program": "萬千寵愛",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "20:30",
+          "program": "大學堂",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:30",
+          "end": "21:00",
+          "program": "大地書香",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "港台講台",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "22:20",
+          "end": "24:00",
+          "program": "周末鬥秀場",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        }
+      ]
+    },
+    {
+      "station_id": "rthk2",
+      "name": "香港电台第2台",
+      "timezone": "Asia/Hong_Kong",
+      "source_url": "https://www.rthk.hk/radio/radio2",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
+      "default_program": "有音乐 有快乐",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "Music Angel",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "02:00",
+          "end": "06:00",
+          "program": "輕談淺唱不夜天",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "晨光第一線",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "12:00",
+          "program": "瘋 Show 快活人",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "音樂中年",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "15:00",
+          "program": "Made in Hong Kong 李志剛",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "17:00",
+          "program": "三五成群",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "19:00",
+          "program": "騷動音樂",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "Albert Au 區瑞強",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "恬淡情懷",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "音樂情人",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "她．他．它",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "音樂說",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "06:00",
+          "end": "09:00",
+          "program": "知識會社",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "10:00",
+          "program": "灣區生活一小時",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "安哥同學會",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "生活進行式",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "中文歌曲龍虎榜",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "終身美麗",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "17:00",
+          "program": "Gen Z 去跟峰",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "弦來是這樣的",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "大娛樂家",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "20:30",
+          "program": "銀河追星",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:30",
+          "end": "21:00",
+          "program": "開卷樂",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "藝文谷",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "阿郎戀曲",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "周末萬歲",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "音樂關係",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "06:00",
+          "end": "08:00",
+          "program": "Beautiful Sunday",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "08:00",
+          "end": "10:00",
+          "program": "玩玩星期天",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "Sun 生活",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "京港話你知",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "全球華語流行歌曲榜",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "音樂無界",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "好心情經理人",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "有尾相伴",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "華語音樂風",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "20:30",
+          "program": "語妙天下",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:30",
+          "end": "21:00",
+          "program": "Sci時間",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "2000 靚歌再重聚",
+          "verified": false,
+          "note": "从 RTHK 官网 SingleFile 抓取，需核对"
+        }
+      ]
+    },
+    {
+      "station_id": "bccnews",
+      "name": "中广新闻网",
+      "timezone": "Asia/Taipei",
+      "source_url": "https://www.bcc.com.tw/news_program.asp#.YVU5tbgzaUk",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
+      "default_program": "新闻快又广",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "bccpop",
+      "name": "中广流行网",
+      "timezone": "Asia/Taipei",
+      "source_url": "https://www.bcc.com.tw/news2_list.asp",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
+      "default_program": "i like 103 I like radio",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "asiafmtw",
+      "name": "台湾亚洲电台",
+      "timezone": "Asia/Taipei",
+      "source_url": "https://www.asiafm.com.tw/program/",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
+      "default_program": "最摇摆娱乐台",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "uforadio",
+      "name": "飞碟电台",
+      "timezone": "Asia/Taipei",
+      "source_url": "https://www.uforadio.com.tw/schedule",
+      "last_verified": "2026-11-26",
+      "verification_status": "",
+      "default_program": "空中的梦想家就爱电你UFO",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "asiafmcn",
+      "name": "亚洲音乐台",
+      "timezone": "Asia/Shanghai",
+      "source_url": null,
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "亚洲音乐台",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲音乐台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲音乐台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲音乐台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        }
+      ]
+    },
+    {
+      "station_id": "asiafmhd",
+      "name": "亚洲HD音乐台",
+      "timezone": "Asia/Shanghai",
+      "source_url": null,
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "亚洲HD音乐台",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲HD音乐台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲HD音乐台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲HD音乐台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        }
+      ]
+    },
+    {
+      "station_id": "asiafmsky",
+      "name": "亚洲天空台",
+      "timezone": "Asia/Shanghai",
+      "source_url": null,
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "亚洲音乐天空台",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲音乐天空台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲音乐天空台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲音乐天空台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        }
+      ]
+    },
+    {
+      "station_id": "asiafmcantopop",
+      "name": "亚洲粤语台",
+      "timezone": "Asia/Shanghai",
+      "source_url": null,
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "亚洲粤语台",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲粤语台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲粤语台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲粤语台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        }
+      ]
+    },
+    {
+      "station_id": "asiafmhot",
+      "name": "亚洲热歌台",
+      "timezone": "Asia/Shanghai",
+      "source_url": null,
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "亚洲热歌台",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲热歌台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲热歌台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "亚洲热歌台",
+          "verified": false,
+          "note": "Template: no schedule published"
+        }
+      ]
     }
   ]
 }
