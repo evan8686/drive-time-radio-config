@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "repo": "evan8686/drive-time-radio-config",
   "source": "upload.xlsx Sheet1, 12 stations",
   "stations_url": "https://raw.githubusercontent.com/evan8686/drive-time-radio-config/main/radio/stations.json",
@@ -219,7 +219,7 @@
       "timezone": "Europe/London",
       "logo": "BBC_Radio_1.png",
       "stream_url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=320000.norewind.m3u8",
-      "stream_kind": "hls",
+      "stream_kind": "token_hls",
       "default_program": "The biggest new pop & all-day vibes.",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.bbc.co.uk/schedules/p00fzl86"
@@ -323,7 +323,7 @@
       "logo": "Cadena100.png",
       "stream_url": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
       "stream_kind": "direct_mp3",
-      "default_program": "",
+      "default_program": "La mejor variedad musical",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.cadena100.es/programas"
     },
@@ -376,7 +376,7 @@
       "stream_kind": "token_hls",
       "default_program": "中国之声，此时此刻",
       "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": null
+      "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
     },
     {
       "id": "cnr2",
@@ -393,7 +393,7 @@
       "stream_kind": "token_hls",
       "default_program": "我要我的音乐",
       "default_now_playing": "No info 未获取曲目信息",
-      "schedule_url": null
+      "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
     },
     {
       "id": "los40",
@@ -544,7 +544,7 @@
       "logo": "UFO_Radio.png",
       "stream_url": "https://stream.rcs.revma.com/em90w4aeewzuv",
       "stream_kind": "token_url",
-      "default_program": "空中的梦想家就爱电你UFO",
+      "default_program": "空中的夢想家，就愛電你UFO",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": "https://www.uforadio.com.tw/schedule"
     },
