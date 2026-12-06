@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "days_note": "days: 1=Monday, 2=Tuesday, 3=Wednesday, 4=Thursday, 5=Friday, 6=Saturday, 0=Sunday. Every station has separate Monday-Friday, Saturday and Sunday entries, even when Saturday and Sunday are identical. Times are local station time in the station's timezone field. Entries never cross midnight: an overnight programme is split into a 20:00-24:00 entry and a 00:00-06:00 entry on the following day.",
   "notes": [
     "YES 933 is the previously verified v3 (2026-11-23), copied unchanged.",
@@ -18,7 +18,7 @@
       "source_url": "https://www.melisten.sg/radio/yes-933/schedule",
       "last_verified": "2026-11-26",
       "verification_status": "VERIFIED against melisten rendered page 2026-11-23 — full week 00:00-24:00 covered; see _verification_method for the grid-reading caveat",
-      "default_program": "好歌不停播",
+      "default_program": "顶尖流行音乐电台",
       "exceptions": [],
       "weekly": [
         {
@@ -6697,6 +6697,265 @@
           "note": "Template: no schedule published"
         }
       ]
+    },
+    {
+      "station_id": "cgtnradio",
+      "name": "CGTN Radio",
+      "timezone": "Asia/Shanghai",
+      "source_url": "https://radio.cgtn.com/shows/22",
+      "last_verified": "",
+      "verification_status": "",
+      "default_program": "CGTN Hear the Difference",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "bloomberg",
+      "name": "Bloomberg Radio",
+      "timezone": "America/New_York",
+      "source_url": "https://www.bloombergradio.com/",
+      "last_verified": "",
+      "verification_status": "",
+      "default_program": "Where the World Turns for Business",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "nrj",
+      "name": "NRJ",
+      "timezone": "Europe/Paris",
+      "source_url": "https://www.nrj.fr/grille-emissions",
+      "last_verified": "2026-12-07",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "Hit Music Only!",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1
+          ],
+          "start": "00:00",
+          "end": "04:00",
+          "program": "+ de 30 minutes non-Stop sur NRJ",
+          "verified": true
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "04:00",
+          "end": "06:00",
+          "program": "Le PréMorning",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "Manu sur NRJ",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "13:00",
+          "program": "Double F",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "16:00",
+          "program": "Tom Lefèvre",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "Le 16/18 sur NRJ",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "HIT LIST NRJ avec Marine",
+          "verified": true
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "Le SuperShow sur NRJ",
+          "verified": true
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "04:00",
+          "program": "+ de 30 minutes non-Stop sur NRJ",
+          "verified": true
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "04:00",
+          "end": "06:00",
+          "program": "Le PréMorning",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "NRJ Extravadance",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "06:00",
+          "end": "12:00",
+          "program": "Thibo",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "12:00",
+          "end": "18:00",
+          "program": "+ de 30 minutes non-Stop sur NRJ",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "Martin Dixneuf",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "DJ BENS sur NRJ",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "NRJ Extravadance by Morgan Nagoya",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "NRJ Extravadance",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "L'EuroHot 30",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "HIT LIST NRJ avec Martin Dixneuf",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "station_id": "rixfm",
+      "name": "RIX FM",
+      "timezone": "Europe/Stockholm",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "mixmegapol",
+      "name": "Mix Megapol",
+      "timezone": "Europe/Stockholm",
+      "source_url": "https://radioplay.se/mixmegapol",
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "",
+      "exceptions": [],
+      "weekly": []
     }
   ]
 }
