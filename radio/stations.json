@@ -737,8 +737,8 @@
       "broadcaster": "Viaplay集团",
       "timezone": "Europe/Stockholm",
       "logo": "RIX-FM.png",
-      "stream_url": "https://fm01-ice.stream.khz.se/fm01_mp3",
-      "stream_kind": "direct_mp3",
+      "stream_url": "https://fm01-ice.stream.khz.se/fm01_aac",
+      "stream_kind": "direct_aac",
       "default_program": "Bäst musik just nu",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": null
