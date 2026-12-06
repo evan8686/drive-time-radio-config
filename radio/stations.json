@@ -721,7 +721,7 @@
       "stream_url": "https://streaming.nrjaudio.fm/ouj3jtnxeb5p?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=",
       "stream_kind": "direct_aac",
       "default_program": "Hit Music Only!",
-      "default_now_playing": "No info 未获取曲目信息",
+      "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.nrj.fr/grille-emissions",
       "ignore_icy": true
     },
@@ -740,7 +740,7 @@
       "stream_url": "https://fm01-ice.stream.khz.se/fm01_mp3",
       "stream_kind": "direct_mp3",
       "default_program": "Bäst musik just nu",
-      "default_now_playing": "No info 未获取曲目信息",
+      "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": null
     },
     {
@@ -758,7 +758,7 @@
       "stream_url": "https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_mp3",
       "stream_kind": "direct_mp3",
       "default_program": "Den perfekta blandningen",
-      "default_now_playing": "No info 未获取曲目信息",
+      "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://radioplay.se/mixmegapol"
     }
   ]
