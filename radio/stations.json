@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "repo": "evan8686/drive-time-radio-config",
   "source": "upload.xlsx Sheet1, 12 stations",
   "stations_url": "https://raw.githubusercontent.com/evan8686/drive-time-radio-config/main/radio/stations.json",
-  "logo_base_url": "https://gh-proxy.org/https://raw.githubusercontent.com/evan8686/drive-time-radio-config/main/logo/",
+  "logo_base_url": "https://cdn.jsdelivr.net/gh/evan8686/drive-time-radio-config@main/logo/",
   "logo_dir_relative_to_this_file": "../logo",
   "notes": [
     "logo 字段只填文件名。logo 实际放在仓库的 logo/ 目录，App 按 logo_base_url + logo 拼出完整地址，或按相对路径 ../logo/<文件名> 解析。本文件预定放在仓库的 radio/ 目录（radio/stations.json），该目录目前只有 .gitkeep。",
@@ -632,6 +632,40 @@
       "default_program": "亚洲热歌台",
       "default_now_playing": "No info 未获取曲目信息",
       "schedule_url": null
+    },
+    {
+      "id": "cgtnradio",
+      "name": "CGTN Radio",
+      "categories": [
+        "外语",
+        "新闻"
+      ],
+      "region": "中国",
+      "genre": "新闻资讯",
+      "timezone": "Asia/Shanghai",
+      "logo": "CGTNRadio.png",
+      "stream_url": "https://ytcast2.radio.cn/110/radios/60734/index_60734.m3u8?type=1&key=280a3036a64fc9445c5c7045c6219d1d&time=6b158e79",
+      "stream_kind": "token_hls",
+      "default_program": "CGTN Hear the Difference",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://radio.cgtn.com/shows/22"
+    },
+    {
+      "id": "bloomberg",
+      "name": "Bloomberg Radio",
+      "categories": [
+        "外语",
+        "新闻"
+      ],
+      "region": "美国",
+      "genre": "新闻资讯",
+      "timezone": "America/New_York",
+      "logo": "Bloomberg_Radio.png",
+      "stream_url": "https://29327.live.streamtheworld.com/WBBRAMAAC48RW/CLOUD/HLS/playlist.m3u8",
+      "stream_kind": "token_hls",
+      "default_program": "Where the World Turns for Business",
+      "default_now_playing": "No info 未获取曲目信息",
+      "schedule_url": "https://www.bloombergradio.com/"
     }
   ]
 }
