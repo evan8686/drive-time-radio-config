@@ -924,7 +924,7 @@
       "logo": "SBS_Power_FM.png",
       "stream_url": "https://bestforv.kdns.fr/sbspowerfm",
       "stream_kind": "token_hls",
-      "default_program": "",
+      "default_program": "기분 좋은 에너지, SBS 파워FM",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": null
     }
