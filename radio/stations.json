@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "repo": "evan8686/drive-time-radio-config",
   "source": "upload.xlsx Sheet1, 12 stations",
   "stations_url": "https://raw.githubusercontent.com/evan8686/drive-time-radio-config/main/radio/stations.json",
@@ -450,7 +450,7 @@
         "华语",
         "新闻"
       ],
-      "region": "中国",
+      "region": "中国大陆",
       "genre": "新闻资讯",
       "broadcaster": "中央广播电视总台",
       "lang": [
@@ -471,7 +471,7 @@
         "音乐",
         "华语"
       ],
-      "region": "中国",
+      "region": "中国大陆",
       "genre": "流行音乐",
       "broadcaster": "中央广播电视总台",
       "lang": [
@@ -681,7 +681,7 @@
         "音乐",
         "华语"
       ],
-      "region": "中国",
+      "region": "中国大陆",
       "genre": "流行音乐",
       "broadcaster": "四川亚台文化传媒",
       "lang": [
@@ -702,7 +702,7 @@
         "音乐",
         "华语"
       ],
-      "region": "中国",
+      "region": "中国大陆",
       "genre": "流行音乐",
       "broadcaster": "四川亚台文化传媒",
       "lang": [
@@ -723,7 +723,7 @@
         "音乐",
         "外语"
       ],
-      "region": "中国",
+      "region": "中国大陆",
       "genre": "流行音乐",
       "broadcaster": "四川亚台文化传媒",
       "lang": [
@@ -744,7 +744,7 @@
         "音乐",
         "华语"
       ],
-      "region": "中国",
+      "region": "中国大陆",
       "genre": "流行音乐",
       "broadcaster": "四川亚台文化传媒",
       "lang": [
@@ -766,7 +766,7 @@
         "音乐",
         "华语"
       ],
-      "region": "中国",
+      "region": "中国大陆",
       "genre": "流行音乐",
       "broadcaster": "四川亚台文化传媒",
       "lang": [
@@ -787,7 +787,7 @@
         "外语",
         "新闻"
       ],
-      "region": "中国",
+      "region": "中国大陆",
       "genre": "新闻资讯",
       "broadcaster": "中央广播电视总台",
       "lang": [
@@ -885,6 +885,27 @@
       "default_program": "Den perfekta blandningen",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://radioplay.se/mixmegapol"
+    },
+    {
+      "id": "fm4u",
+      "name": "MBC FM4U",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "韩国",
+      "genre": "流行音乐",
+      "broadcaster": "韩国文化广播公司",
+      "lang": [
+        "韩语"
+      ],
+      "timezone": "Asia/Seoul",
+      "logo": "MBC_FM4U.png",
+      "stream_url": "ttps://bestforv.kdns.fr/mbcfm4u",
+      "stream_kind": "token_hls",
+      "default_program": "음악이 흐르는 91.9",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://schedule.imbc.com/"
     }
   ]
 }
