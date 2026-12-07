@@ -30,6 +30,9 @@
       "region": "新加坡",
       "genre": "流行音乐",
       "broadcaster": "新传媒集团",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Singapore",
       "logo": "MediacorpYes933.png",
       "stream_url": "https://22903.live.streamtheworld.com/MP3_YES933_SC",
@@ -48,6 +51,9 @@
       "region": "新加坡",
       "genre": "流行音乐",
       "broadcaster": "新传媒集团",
+      "lang": [
+        "英语"
+      ],
       "timezone": "Asia/Singapore",
       "logo": "Mediacorp987FM.png",
       "stream_url": "https://22893.live.streamtheworld.com/MP3_987FM_SC?dist=radiosingapore",
@@ -66,6 +72,9 @@
       "region": "新加坡",
       "genre": "新闻资讯",
       "broadcaster": "新传媒集团",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Singapore",
       "logo": "MediacorpCapital958.png",
       "stream_url": "https://22893.live.streamtheworld.com/MP3_CAPITAL958FM_SC",
@@ -84,6 +93,9 @@
       "region": "新加坡",
       "genre": "流行音乐",
       "broadcaster": "新传媒集团",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Singapore",
       "logo": "MediacorpLove972.png",
       "stream_url": "https://28443.live.streamtheworld.com/MP3_LOVE972FM_SC?dist=radiosingapore",
@@ -102,6 +114,9 @@
       "region": "新加坡",
       "genre": "流行音乐",
       "broadcaster": "新加坡报业控股",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Singapore",
       "logo": "SPHUFM1003.png",
       "stream_url": "https://22243.live.streamtheworld.com/UFM_1003_SC",
@@ -120,6 +135,9 @@
       "region": "新加坡",
       "genre": "流行音乐",
       "broadcaster": "新加坡报业控股",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Singapore",
       "logo": "SPHhaofm963.png",
       "stream_url": "https://22283.live.streamtheworld.com/HAO_963_SC",
@@ -138,6 +156,9 @@
       "region": "新加坡",
       "genre": "流行音乐",
       "broadcaster": "So Drama! 娱乐",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Singapore",
       "logo": "SAFRA883jia.png",
       "stream_url": "https://28093.live.streamtheworld.com/883JIA_SC",
@@ -156,6 +177,9 @@
       "region": "新加坡",
       "genre": "流行音乐",
       "broadcaster": "So Drama! 娱乐",
+      "lang": [
+        "英语"
+      ],
       "timezone": "Asia/Singapore",
       "logo": "SAFRApower98.png",
       "stream_url": "https://28093.live.streamtheworld.com/POWER98_LOVESONGS_SC",
@@ -174,6 +198,9 @@
       "region": "马来西亚",
       "genre": "流行音乐",
       "broadcaster": "Astro控股",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Kuala_Lumpur",
       "logo": "AstroMyFM.png",
       "stream_url": "https://stream.rcs.revma.com/hc3unrtbv4uvv/hls.m3u8",
@@ -192,6 +219,9 @@
       "region": "马来西亚",
       "genre": "流行音乐",
       "broadcaster": "Astro控股",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Kuala_Lumpur",
       "logo": "AstroMelody.png",
       "stream_url": "https://n03-us2.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8",
@@ -210,6 +240,9 @@
       "region": "马来西亚",
       "genre": "流行音乐",
       "broadcaster": "Astro控股",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Kuala_Lumpur",
       "logo": "AstroGoxuan.png",
       "stream_url": "https://n02-us2.rcs.revma.com/xt9nhzsbv4uvv/hls.m3u8",
@@ -228,6 +261,9 @@
       "region": "英国",
       "genre": "流行音乐",
       "broadcaster": "英国广播公司",
+      "lang": [
+        "英语"
+      ],
       "timezone": "Europe/London",
       "logo": "BBC_Radio_1.png",
       "stream_url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=320000.norewind.m3u8",
@@ -246,6 +282,10 @@
       "region": "台湾地区",
       "genre": "流行音乐",
       "broadcaster": "台北国际社区文化基金会",
+      "lang": [
+        "华语",
+        "英语"
+      ],
       "timezone": "Asia/Taipei",
       "logo": "ICRT.png",
       "stream_url": "https://n03-us1.rcs.revma.com/nkdfurztxp3vv?rj-ttl=5&rj-tok=AAABojL0btkAmfNIRym8XQCuIA",
@@ -264,6 +304,9 @@
       "region": "英国",
       "genre": "流行音乐",
       "broadcaster": "环球媒体与娱乐公司",
+      "lang": [
+        "英语"
+      ],
       "timezone": "Europe/London",
       "logo": "CapitalFM.png",
       "stream_url": "https://media-ssl.musicradio.com/CapitalUK",
@@ -281,7 +324,11 @@
       ],
       "region": "菲律宾",
       "genre": "流行音乐",
-      "broadcaster": "进步广播公司",
+      "broadcaster": "菲律宾进步广播公司",
+      "lang": [
+        "英语",
+        "菲律宾语"
+      ],
       "timezone": "Asia/Manila",
       "logo": "Wish1075.png",
       "stream_url": "https://radio.wish1075.com/web/stream/wish.m3u8",
@@ -300,7 +347,10 @@
       ],
       "region": "菲律宾",
       "genre": "流行音乐",
-      "broadcaster": "MBC媒体集团",
+      "broadcaster": "菲律宾MBC媒体集团",
+      "lang": [
+        "菲律宾语"
+      ],
       "timezone": "Asia/Manila",
       "logo": "LoveRadioPH.png",
       "stream_url": "https://azura.loveradio.com.ph/listen/love_radio_manila/radio.mp3",
@@ -319,6 +369,9 @@
       "region": "美国",
       "genre": "流行音乐",
       "broadcaster": "iHeartMedia",
+      "lang": [
+        "英语"
+      ],
       "timezone": "America/Los_Angeles",
       "logo": "KIISFM.png",
       "stream_url": "https://stream.revma.ihrhls.com/zc185",
@@ -337,6 +390,9 @@
       "region": "西班牙",
       "genre": "流行音乐",
       "broadcaster": "Ábside Media",
+      "lang": [
+        "西班牙语"
+      ],
       "timezone": "Europe/Madrid",
       "logo": "Cadena100.png",
       "stream_url": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
@@ -355,6 +411,9 @@
       "region": "西班牙",
       "genre": "流行音乐",
       "broadcaster": "Prisa Radio",
+      "lang": [
+        "西班牙语"
+      ],
       "timezone": "Europe/Madrid",
       "logo": "Cadena_Dial.png",
       "stream_url": "http://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
@@ -373,6 +432,9 @@
       "region": "美国",
       "genre": "流行音乐",
       "broadcaster": "iHeartMedia",
+      "lang": [
+        "英语"
+      ],
       "timezone": "America/New_York",
       "logo": "Z100.png",
       "stream_url": "https://stream.revma.ihrhls.com/zc1469",
@@ -391,6 +453,9 @@
       "region": "中国",
       "genre": "新闻资讯",
       "broadcaster": "中央广播电视总台",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Shanghai",
       "logo": "CNRNatinal.png",
       "stream_url": "https://ytcast2.radio.cn/110/radios/40639/index_40639.m3u8?type=1&key=c8b017830c7cc11800a8670c72d9d2a4&time=6b10ae24",
@@ -409,6 +474,9 @@
       "region": "中国",
       "genre": "流行音乐",
       "broadcaster": "中央广播电视总台",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Shanghai",
       "logo": "CNRMusicRadio.png",
       "stream_url": "https://ytcast2.radio.cn/110/radios/40641/index_40641.m3u8?type=1&key=7d20532fc397324f8efd618e45e028b2&time=6b10b0a3",
@@ -427,6 +495,9 @@
       "region": "西班牙",
       "genre": "流行音乐",
       "broadcaster": "Prisa Radio",
+      "lang": [
+        "西班牙语"
+      ],
       "timezone": "Europe/Madrid",
       "logo": "Los_40.png",
       "stream_url": "https://29346.live.streamtheworld.com/LOS40AAC.aac",
@@ -445,6 +516,9 @@
       "region": "香港地区",
       "genre": "流行音乐",
       "broadcaster": "香港新城广播",
+      "lang": [
+        "粤语"
+      ],
       "timezone": "Asia/Hong_Kong",
       "logo": "Metro_Info.png",
       "stream_url": "https://1603884249.rsc.cdn77.org/1603884249/index.m3u8",
@@ -463,6 +537,9 @@
       "region": "香港地区",
       "genre": "新闻资讯",
       "broadcaster": "香港新城广播",
+      "lang": [
+        "粤语"
+      ],
       "timezone": "Asia/Hong_Kong",
       "logo": "Metro_Finance.png",
       "stream_url": "https://1716664847.rsc.cdn77.org/1716664847/index.m3u8",
@@ -481,6 +558,9 @@
       "region": "香港地区",
       "genre": "新闻资讯",
       "broadcaster": "香港电台",
+      "lang": [
+        "粤语"
+      ],
       "timezone": "Asia/Hong_Kong",
       "logo": "RTHK_Radio_1.png",
       "stream_url": "https://stm.rthk.hk/radio1",
@@ -499,6 +579,9 @@
       "region": "香港地区",
       "genre": "流行音乐",
       "broadcaster": "香港电台",
+      "lang": [
+        "粤语"
+      ],
       "timezone": "Asia/Hong_Kong",
       "logo": "RTHK_Radio_2.png",
       "stream_url": "https://stm.rthk.hk/radio2",
@@ -517,6 +600,9 @@
       "region": "台湾地区",
       "genre": "新闻资讯",
       "broadcaster": "台湾中国广播公司",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Taipei",
       "logo": "BCC_News.png",
       "stream_url": "https://stream.rcs.revma.com/fgtx07f3qtzuv",
@@ -535,6 +621,9 @@
       "region": "台湾地区",
       "genre": "流行音乐",
       "broadcaster": "台湾中国广播公司",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Taipei",
       "logo": "BCC_POP.png",
       "stream_url": "https://stream.rcs.revma.com/s1zttsg3qtzuv",
@@ -553,6 +642,9 @@
       "region": "台湾地区",
       "genre": "流行音乐",
       "broadcaster": "亚洲广播股份有限公司",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Taipei",
       "logo": "AsiaFM927TW.png",
       "stream_url": "https://stream.rcs.revma.com/xpgtqc74hv8uv",
@@ -571,6 +663,9 @@
       "region": "台湾地区",
       "genre": "新闻资讯",
       "broadcaster": "飞碟广播股份有限公司",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Taipei",
       "logo": "UFO_Radio.png",
       "stream_url": "https://stream.rcs.revma.com/em90w4aeewzuv",
@@ -589,6 +684,9 @@
       "region": "中国",
       "genre": "流行音乐",
       "broadcaster": "四川亚台文化传媒",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Shanghai",
       "logo": "AsiaFMmain.png",
       "stream_url": "http://asiafm.hk:8000/asiafm",
@@ -607,6 +705,9 @@
       "region": "中国",
       "genre": "流行音乐",
       "broadcaster": "四川亚台文化传媒",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Shanghai",
       "logo": "AsiaFMHDMusic.png",
       "stream_url": "http://asiafm.hk:8000/asiafmhd",
@@ -625,6 +726,9 @@
       "region": "中国",
       "genre": "流行音乐",
       "broadcaster": "四川亚台文化传媒",
+      "lang": [
+        "英语"
+      ],
       "timezone": "Asia/Shanghai",
       "logo": "AsiaFMSky.png",
       "stream_url": "http://funradio.cn:8000/funradio",
@@ -643,6 +747,9 @@
       "region": "中国",
       "genre": "流行音乐",
       "broadcaster": "四川亚台文化传媒",
+      "lang": [
+        "粤语"
+      ],
       "timezone": "Asia/Shanghai",
       "logo": "AsiaFMCantopop.png",
       "stream_url": "http://yyt.asiafm.net:8000/asiafm",
@@ -662,6 +769,9 @@
       "region": "中国",
       "genre": "流行音乐",
       "broadcaster": "四川亚台文化传媒",
+      "lang": [
+        "华语"
+      ],
       "timezone": "Asia/Shanghai",
       "logo": "AsiaFMHits.png",
       "stream_url": "http://hot.asiafm.net:8000/asiafm",
@@ -680,6 +790,9 @@
       "region": "中国",
       "genre": "新闻资讯",
       "broadcaster": "中央广播电视总台",
+      "lang": [
+        "英语"
+      ],
       "timezone": "Asia/Shanghai",
       "logo": "CGTNRadio.png",
       "stream_url": "https://ytcast2.radio.cn/110/radios/60734/index_60734.m3u8?type=1&key=280a3036a64fc9445c5c7045c6219d1d&time=6b158e79",
@@ -698,6 +811,9 @@
       "region": "美国",
       "genre": "新闻资讯",
       "broadcaster": "彭博新闻社",
+      "lang": [
+        "英语"
+      ],
       "timezone": "America/New_York",
       "logo": "Bloomberg_Radio.png",
       "stream_url": "https://29327.live.streamtheworld.com/WBBRAMAAC48RW/CLOUD/HLS/playlist.m3u8",
@@ -716,6 +832,9 @@
       "region": "法国",
       "genre": "流行音乐",
       "broadcaster": "NRJ Group",
+      "lang": [
+        "法语"
+      ],
       "timezone": "Europe/Paris",
       "logo": "NRJ.png",
       "stream_url": "https://streaming.nrjaudio.fm/ouj3jtnxeb5p?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=",
@@ -735,10 +854,13 @@
       "region": "瑞典",
       "genre": "流行音乐",
       "broadcaster": "Viaplay集团",
+      "lang": [
+        "瑞典语"
+      ],
       "timezone": "Europe/Stockholm",
       "logo": "RIX-FM.png",
-      "stream_url": "https://fm01-ice.stream.khz.se/fm01_aac",
-      "stream_kind": "direct_aac",
+      "stream_url": "https://fm01-ice.stream.khz.se/fm01_mp3",
+      "stream_kind": "direct_mp3",
       "default_program": "Bäst musik just nu",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": null
@@ -753,6 +875,9 @@
       "region": "瑞典",
       "genre": "流行音乐",
       "broadcaster": "Bauer Media",
+      "lang": [
+        "瑞典语"
+      ],
       "timezone": "Europe/Stockholm",
       "logo": "mixmegapol.png",
       "stream_url": "https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_mp3",
