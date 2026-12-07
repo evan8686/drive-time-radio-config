@@ -927,6 +927,92 @@
       "default_program": "기분 좋은 에너지, SBS 파워FM",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": null
+    },
+    {
+      "id": "cnrbusiness",
+      "name": "央广经济之声",
+      "categories": [
+        "华语",
+        "新闻"
+      ],
+      "region": "中国大陆",
+      "genre": "新闻资讯",
+      "broadcaster": "中央广播电视总台",
+      "lang": [
+        "华语"
+      ],
+      "timezone": "Asia/Shanghai",
+      "logo": "CNRBusiness.png",
+      "stream_url": "http://ngcdn002.cnr.cn/live/jjzs/index.m3u8",
+      "stream_kind": "token_hls",
+      "default_program": "经济之声，天下财经",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
+    },
+    {
+      "id": "crinews",
+      "name": "CRI 环球资讯",
+      "categories": [
+        "华语",
+        "新闻"
+      ],
+      "region": "中国大陆",
+      "genre": "新闻资讯",
+      "broadcaster": "中央广播电视总台",
+      "lang": [
+        "华语",
+        "其他"
+      ],
+      "timezone": "Asia/Shanghai",
+      "logo": "CRINews.png",
+      "stream_url": "http://sk.cri.cn/hyhq.m3u8",
+      "stream_kind": "token_hls",
+      "default_program": "CRI 环球资讯",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
+    },
+    {
+      "id": "crivscs",
+      "name": "CRI 南海之声",
+      "categories": [
+        "华语",
+        "新闻"
+      ],
+      "region": "中国大陆",
+      "genre": "新闻资讯",
+      "broadcaster": "中央广播电视总台",
+      "lang": [
+        "华语",
+        "其他"
+      ],
+      "timezone": "Asia/Shanghai",
+      "logo": "CRIVSCS.png",
+      "stream_url": "http://sk.cri.cn/nhzs.m3u8",
+      "stream_kind": "token_hls",
+      "default_program": "CRI 环球资讯",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
+    },
+    {
+      "id": "cnrtraffic",
+      "name": "中国交通广播",
+      "categories": [
+        "华语",
+        "新闻"
+      ],
+      "region": "中国大陆",
+      "genre": "新闻资讯",
+      "broadcaster": "中央广播电视总台",
+      "lang": [
+        "华语"
+      ],
+      "timezone": "Asia/Shanghai",
+      "logo": "CNRTraffic.png",
+      "stream_url": "http://ngcdn001.cnr.cn/live/gsgljtgb/index.m3u8",
+      "stream_kind": "token_hls",
+      "default_program": "CRI 环球资讯",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
     }
   ]
 }
