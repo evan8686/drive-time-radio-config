@@ -906,6 +906,27 @@
       "default_program": "음악이 흐르는 91.9",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://schedule.imbc.com/"
+    },
+    {
+      "id": "sbspowerfm",
+      "name": "SBS Power FM",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "韩国",
+      "genre": "流行音乐",
+      "broadcaster": "SBS股份有限公司",
+      "lang": [
+        "韩语"
+      ],
+      "timezone": "Asia/Seoul",
+      "logo": "SBS_Power_FM.png",
+      "stream_url": "https://bestforv.kdns.fr/sbspowerfm",
+      "stream_kind": "token_hls",
+      "default_program": "",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": null
     }
   ]
 }
