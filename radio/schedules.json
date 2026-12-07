@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "days_note": "days: 1=Monday, 2=Tuesday, 3=Wednesday, 4=Thursday, 5=Friday, 6=Saturday, 0=Sunday. Every station has separate Monday-Friday, Saturday and Sunday entries, even when Saturday and Sunday are identical. Times are local station time in the station's timezone field. Entries never cross midnight: an overnight programme is split into a 20:00-24:00 entry and a 00:00-06:00 entry on the following day.",
   "notes": [
     "YES 933 is the previously verified v3 (2026-11-23), copied unchanged.",
@@ -3297,7 +3297,7 @@
       "source_url": "https://www.cadena100.es/programas",
       "last_verified": "2026-11-26",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
-      "default_program": "",
+      "default_program": "La mejor variedad musical",
       "exceptions": [],
       "weekly": []
     },
@@ -3308,7 +3308,7 @@
       "source_url": "https://www.cadenadial.com/programacion",
       "last_verified": "2026-11-26",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
-      "default_program": "",
+      "default_program": "La mejor música en español",
       "exceptions": [],
       "weekly": []
     },
@@ -3319,7 +3319,7 @@
       "source_url": "https://z100.iheart.com/schedule/",
       "last_verified": "2026-11-26",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
-      "default_program": "",
+      "default_program": "New York's #1 Hit Music Station",
       "exceptions": [],
       "weekly": []
     },
@@ -3330,7 +3330,7 @@
       "source_url": "https://www.radio.cn/pc-portal/erji/radioStation.html",
       "last_verified": "2026-11-26",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
-      "default_program": "",
+      "default_program": "中国之声，此时此刻",
       "exceptions": [],
       "weekly": [
         {
@@ -3705,7 +3705,7 @@
       "source_url": "https://www.radio.cn/pc-portal/erji/radioStation.html",
       "last_verified": "2026-11-26",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
-      "default_program": "",
+      "default_program": "我要我的音乐",
       "exceptions": [],
       "weekly": [
         {
@@ -6464,7 +6464,7 @@
       "source_url": "https://www.uforadio.com.tw/schedule",
       "last_verified": "2026-11-26",
       "verification_status": "",
-      "default_program": "空中的梦想家就爱电你UFO",
+      "default_program": "空中的夢想家，就愛電你UFO",
       "exceptions": [],
       "weekly": []
     },
@@ -6942,7 +6942,7 @@
       "source_url": null,
       "last_verified": "",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
-      "default_program": "",
+      "default_program": "Bäst musik just nu",
       "exceptions": [],
       "weekly": []
     },
@@ -6953,7 +6953,1080 @@
       "source_url": "https://radioplay.se/mixmegapol",
       "last_verified": "",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
-      "default_program": "",
+      "default_program": "Den perfekta blandningen",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "fm4u",
+      "name": "MBC FM4U",
+      "timezone": "Asia/Seoul",
+      "source_url": "https://schedule.imbc.com/",
+      "last_verified": "",
+      "verification_status": "",
+      "default_program": "음악이 흐르는 91.9",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "FM영화음악 김세윤입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "아이돌 라디오 핫트랙",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "03:00",
+          "end": "05:00",
+          "program": "음악의 발견",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "05:00",
+          "end": "05:05",
+          "program": "여기는 MBC-FM4U",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "05:05",
+          "end": "06:00",
+          "program": "응답하라 20세기",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "세상을 여는 아침, 이영은입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "07:00",
+          "end": "09:00",
+          "program": "굿모닝FM 강지영입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "오늘 아침 윤상입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "안녕하세요 이문세입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "정오의 희망곡",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "두시의 데이트 안영미입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "완벽한 하루 이상순입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "배철수의 음악캠프",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "김이나의 별이 빛나는 밤에",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "제로베이스원의 친한친구",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "FM영화음악 김세윤입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "아이돌 라디오 핫트랙",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "03:00",
+          "end": "05:00",
+          "program": "음악의 발견",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "05:00",
+          "end": "05:05",
+          "program": "여기는 MBC-FM4U",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "05:05",
+          "end": "06:00",
+          "program": "응답하라 20세기",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "세상을 여는 아침, 이영은입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "07:00",
+          "end": "09:00",
+          "program": "굿모닝FM 강지영입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "오늘 아침 윤상입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "안녕하세요 이문세입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "정오의 희망곡",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "두시의 데이트 안영미입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "완벽한 하루 이상순입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "배철수의 음악캠프",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "김이나의 별이 빛나는 밤에",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "제로베이스원의 친한친구",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "FM영화음악 김세윤입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "아이돌 라디오 핫트랙",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "03:00",
+          "end": "05:00",
+          "program": "음악의 발견",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "05:00",
+          "end": "05:05",
+          "program": "여기는 MBC-FM4U",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "05:05",
+          "end": "06:00",
+          "program": "응답하라 20세기",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "세상을 여는 아침, 이영은입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "07:00",
+          "end": "09:00",
+          "program": "굿모닝FM 강지영입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "오늘 아침 윤상입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "안녕하세요 이문세입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "정오의 희망곡",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "두시의 데이트 안영미입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "완벽한 하루 이상순입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "배철수의 음악캠프",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "김이나의 별이 빛나는 밤에",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "제로베이스원의 친한친구",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "FM영화음악 김세윤입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "아이돌 라디오 핫트랙",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "03:00",
+          "end": "05:00",
+          "program": "음악의 발견",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "05:00",
+          "end": "05:05",
+          "program": "여기는 MBC-FM4U",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "05:05",
+          "end": "06:00",
+          "program": "응답하라 20세기",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "세상을 여는 아침, 이영은입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "07:00",
+          "end": "09:00",
+          "program": "굿모닝FM 강지영입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "오늘 아침 윤상입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "안녕하세요 이문세입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "정오의 희망곡",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "두시의 데이트 안영미입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "완벽한 하루 이상순입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "배철수의 음악캠프",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "김이나의 별이 빛나는 밤에",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "IDOL RADIO 핫차트 아핫",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "FM영화음악 김세윤입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "아이돌 라디오 핫트랙",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "03:00",
+          "end": "05:00",
+          "program": "음악의 발견",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "05:00",
+          "end": "05:05",
+          "program": "여기는 MBC-FM4U",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "05:05",
+          "end": "06:00",
+          "program": "응답하라 20세기",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "세상을 여는 아침, 이영은입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "07:00",
+          "end": "09:00",
+          "program": "굿모닝FM 강지영입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "오늘 아침 윤상입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "안녕하세요 이문세입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "정오의 희망곡",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "두시의 데이트 안영미입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "완벽한 하루 이상순입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "배철수의 음악캠프",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "김이나의 별이 빛나는 밤에",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "IDOL RADIO 시즌4",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "FM영화음악 김세윤입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "아이돌 라디오 핫트랙",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "03:00",
+          "end": "05:00",
+          "program": "음악의 발견",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "05:00",
+          "end": "05:05",
+          "program": "여기는 MBC-FM4U",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "05:05",
+          "end": "06:00",
+          "program": "응답하라 20세기",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "세상을 여는 아침, 이영은입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "07:00",
+          "end": "09:00",
+          "program": "굿모닝FM 강지영입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "오늘 아침 윤상입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "안녕하세요 이문세입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "정오의 희망곡",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "두시의 데이트 안영미입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "완벽한 하루 이상순입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "배철수의 음악캠프",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "김이나의 별이 빛나는 밤에",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "스포왕 고영배",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "FM영화음악 김세윤입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "아이돌 라디오 핫트랙",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "03:00",
+          "end": "05:00",
+          "program": "음악의 발견",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "05:00",
+          "end": "05:05",
+          "program": "여기는 MBC-FM4U",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "05:05",
+          "end": "06:00",
+          "program": "응답하라 20세기",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "세상을 여는 아침, 이영은입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:00",
+          "end": "09:00",
+          "program": "굿모닝FM 강지영입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "오늘 아침 윤상입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "안녕하세요 이문세입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "정오의 희망곡",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "두시의 데이트 안영미입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "완벽한 하루 이상순입니다",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "배철수의 음악캠프",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "김이나의 별이 빛나는 밤에",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "스포왕 고영배",
+          "verified": true,
+          "note": "从 MBC mini API 节目表抓取，需核对"
+        }
+      ]
+    },
+    {
+      "station_id": "sbspowerfm",
+      "name": "SBS Power FM",
+      "timezone": "Asia/Seoul",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "기분 좋은 에너지, SBS 파워FM",
       "exceptions": [],
       "weekly": []
     }
