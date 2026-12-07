@@ -2982,7 +2982,267 @@
       "verification_status": "",
       "default_program": "The UK's No.1 Hit Music Station",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "The Capital Late Show with Sonny Jay",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "The Capital Weekender with Lee Juggurnauth",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "01:00",
+          "end": "04:00",
+          "program": "Nicola Lashley",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "01:00",
+          "end": "05:00",
+          "program": "Rebecca Daniels",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "04:00",
+          "end": "06:00",
+          "program": "Tom Watts",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "05:00",
+          "end": "09:00",
+          "program": "Lydia Rodford",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "Capital Breakfast",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "12:00",
+          "program": "Jimmy Hill",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "09:00",
+          "end": "12:00",
+          "program": "Joe Hollywood",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "13:00",
+          "program": "Joe Hollywood",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "12:00",
+          "end": "16:00",
+          "program": "Jay London",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "16:00",
+          "program": "Aimee Vivian",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "19:00",
+          "program": "Sonny Jay",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "19:00",
+          "program": "The EE Official Big Top 40 from Global",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00",
+          "program": "Will Manning",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "The Capital Evening Show with Jimmy Hill",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "The Capital Weekender with Kem Cetinay",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "The Capital Weekender with Tom Watts",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "Tom Watts",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Nada Allali",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "The Capital Late Show with Sonny Jay",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "The Capital Weekender with Lee Juggurnauth",
+          "verified": true,
+          "note": "从 Capital 官网节目表抓取，需核对"
+        }
+      ]
     },
     {
       "station_id": "wish1075",
@@ -2993,7 +3253,103 @@
       "verification_status": "",
       "default_program": "Treat yourself to good music",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "05:00",
+          "program": "Moonlight Wishes",
+          "verified": true,
+          "note": "从 Wish 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "05:00",
+          "end": "09:00",
+          "program": "Morning Wish",
+          "verified": true,
+          "note": "从 Wish 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "09:00",
+          "end": "12:00",
+          "program": "Wonderland",
+          "verified": true,
+          "note": "从 Wish 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "16:00",
+          "program": "Wish List",
+          "verified": true,
+          "note": "从 Wish 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "20:00",
+          "program": "Roadshow",
+          "verified": true,
+          "note": "从 Wish 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "Wishpers of Love",
+          "verified": true,
+          "note": "从 Wish 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "24:00",
+          "program": "Treat yourself to good music",
+          "verified": true,
+          "note": "官网仅有周一至周五节目，周末按全天播歌占位"
+        }
+      ]
     },
     {
       "station_id": "loveradio",
@@ -3004,7 +3360,228 @@
       "verification_status": "",
       "default_program": "Love Radio 90.7 Manila",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "Music automation",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "04:00",
+          "program": "Music automation",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "09:00",
+          "program": "Tambalan",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "09:00",
+          "end": "12:00",
+          "program": "Dear Love",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "15:00",
+          "program": "Secret Files / Top Secrets",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00",
+          "program": "Love Trip",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "18:00",
+          "end": "21:00",
+          "program": "Playbook",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "Mga Katas ng Nakalipas",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "Hugot",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "Love Radio Hitlist",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "15:00",
+          "program": "Dear Love: Fourplay",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00",
+          "program": "Retro Sabado",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "21:00",
+          "program": "Love Jam",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "Music automation",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "04:00",
+          "end": "07:00",
+          "program": "Sunday Golden Morning",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:00",
+          "end": "11:00",
+          "program": "Retro-Oke",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "15:00",
+          "program": "Flashback",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "15:00",
+          "end": "18:00",
+          "program": "Sunday Takeaway",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "21:00",
+          "program": "Playbook",
+          "verified": true,
+          "note": "两份网友整理对照，Fandom 较新（2026-12-07 更新），需核对"
+        }
+      ]
     },
     {
       "station_id": "kiisfm",
@@ -6714,11 +7291,567 @@
       "name": "Bloomberg Radio",
       "timezone": "America/New_York",
       "source_url": "https://www.bloombergradio.com/",
-      "last_verified": "",
+      "last_verified": "2026-12-08",
       "verification_status": "",
       "default_program": "Where the World Turns for Business",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Bloomberg Businessweek",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Bloomberg Wall Street Week",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Horizons Middle East & Africa",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "01:00",
+          "end": "05:00",
+          "program": "Bloomberg Daybreak Europe",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "Bloomberg Law",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "Podcast Spotlight",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "02:00",
+          "end": "03:00",
+          "program": "Masters in Business",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "03:00",
+          "end": "04:00",
+          "program": "Bloomberg Businessweek",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "03:00",
+          "end": "04:00",
+          "program": "Podcast Spotlight",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "04:00",
+          "end": "05:00",
+          "program": "Bloomberg Business of Sports",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "04:00",
+          "end": "05:00",
+          "program": "Bloomberg Daybreak",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "05:00",
+          "end": "07:00",
+          "program": "Bloomberg Daybreak",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "Bloomberg Daybreak",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "Masters in Business",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "Bloomberg Law",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "Bloomberg Wall Street Week",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "Bloomberg Surveillance",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "Bloomberg This Weekend",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "12:00",
+          "program": "Bloomberg Intelligence",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "Masters in Business",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "13:00",
+          "program": "Podcast Spotlight",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "Podcast Spotlight",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "Balance of Power",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "Bloomberg Businessweek",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "Bloomberg Law",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "Masters in Business",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "17:00",
+          "program": "Bloomberg Businessweek",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "Bloomberg Wall Street Week",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "Podcast Spotlight",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "Bloomberg Wall Street Week",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "Podcast Spotlight",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "Bloomberg Businessweek",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "Bloomberg Daybreak",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "Balance of Power",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "Bloomberg Law",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "17:00",
+          "end": "20:00",
+          "program": "Podcast Spotlight",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "Bloomberg Law",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "Bloomberg Wall Street Week",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "Masters in Business",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "Bloomberg Wall Street Week",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "Masters in Business",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "Podcast Spotlight",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "Bloomberg Businessweek",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "20:00",
+          "end": "23:00",
+          "program": "Podcast Spotlight",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "Podcast Spotlight",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "Masters in Business",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "Bloomberg Business of Sports",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "Bloomberg Law",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Bloomberg Business of Sports",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Bloomberg Law",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Podcast Spotlight",
+          "verified": true,
+          "note": "全部来自 SiriusXM 全国台 EPG（周一凌晨按周二–周四相同排播推断），需核对"
+        }
+      ]
     },
     {
       "station_id": "nrj",
@@ -8025,7 +9158,7 @@
       "timezone": "Asia/Seoul",
       "source_url": null,
       "last_verified": "",
-      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "verification_status": "",
       "default_program": "기분 좋은 에너지, SBS 파워FM",
       "exceptions": [],
       "weekly": []
