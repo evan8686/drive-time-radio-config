@@ -901,7 +901,7 @@
       ],
       "timezone": "Asia/Seoul",
       "logo": "MBC_FM4U.png",
-      "stream_url": "ttps://bestforv.kdns.fr/mbcfm4u",
+      "stream_url": "https://bestforv.kdns.fr/mbcfm4u",
       "stream_kind": "token_hls",
       "default_program": "음악이 흐르는 91.9",
       "default_now_playing": "No info 电台未提供该信息",
