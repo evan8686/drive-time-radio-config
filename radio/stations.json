@@ -982,13 +982,13 @@
       "broadcaster": "中央广播电视总台",
       "lang": [
         "华语",
-        "其他"
+        "英语"
       ],
       "timezone": "Asia/Shanghai",
       "logo": "CRIVSCS.png",
       "stream_url": "http://sk.cri.cn/nhzs.m3u8",
       "stream_kind": "token_hls",
-      "default_program": "CRI 环球资讯",
+      "default_program": "南海之声",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
     },
@@ -1009,7 +1009,7 @@
       "logo": "CNRTraffic.png",
       "stream_url": "http://ngcdn001.cnr.cn/live/gsgljtgb/index.m3u8",
       "stream_kind": "token_hls",
-      "default_program": "CRI 环球资讯",
+      "default_program": "服务中国出行",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
     }
