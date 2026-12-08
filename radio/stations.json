@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "repo": "evan8686/drive-time-radio-config",
   "source": "upload.xlsx Sheet1, 12 stations",
   "stations_url": "https://raw.githubusercontent.com/evan8686/drive-time-radio-config/main/radio/stations.json",
@@ -1012,6 +1012,118 @@
       "default_program": "服务中国出行",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
+    },
+    {
+      "id": "j1hits",
+      "name": "J1 Hits",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "日本",
+      "genre": "流行音乐",
+      "broadcaster": "REC Networks",
+      "lang": [
+        "日语"
+      ],
+      "timezone": "Asia/Tokyo",
+      "logo": "J1Hits.png",
+      "stream_url": "https://jenny.torontocast.com:2000/stream/J1HITS",
+      "stream_kind": "direct_mp3",
+      "default_program": "We Love J-POP！",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": null
+    },
+    {
+      "id": "ibizaglobal",
+      "name": "Ibiza Global Radio",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "西班牙",
+      "genre": "电子音乐",
+      "broadcaster": "Grupo Prensa Pitiusa",
+      "lang": [
+        "英语",
+        "西班牙语"
+      ],
+      "timezone": "Europe/Madrid",
+      "logo": "IbizaGlobal.png",
+      "stream_url": "https://cdn-peer021.streaming-pro.com:8025/ibizaglobalradio.mp3",
+      "stream_kind": "direct_mp3",
+      "default_program": "From Ibiza to the world!",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://www.ibizaglobalradio.com/calendar.html",
+      "ignore_icy": true
+    },
+    {
+      "id": "sunshinelive",
+      "name": "SUNSHINE Live",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "德国",
+      "genre": "电子音乐",
+      "broadcaster": "REGIOCAST集团",
+      "lang": [
+        "德语",
+        "英语"
+      ],
+      "timezone": "Europe/Berlin",
+      "logo": "SUNSHINELIVE.png",
+      "stream_url": "https://sunsl.streamabc.net/sunsl-sslsimulcast-mp3-192-4434053",
+      "stream_kind": "token_url",
+      "default_program": "Electronic Music",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": null
+    },
+    {
+      "id": "radiofg",
+      "name": "FG DJ Radio",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "法国",
+      "genre": "电子音乐",
+      "broadcaster": "Maison FG",
+      "lang": [
+        "法语",
+        "英语"
+      ],
+      "timezone": "Europe/Paris",
+      "logo": "Radio_FG.png",
+      "stream_url": "https://stream.rcs.revma.com/wknqhm4yuchvv",
+      "stream_kind": "token_url",
+      "default_program": "FG DJ Radio",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://www.radiofg.com/pages/grille-des-programmes-fg",
+      "ignore_icy": true
+    },
+    {
+      "id": "fghits",
+      "name": "FG Hits Radio",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "法国",
+      "genre": "电子音乐",
+      "broadcaster": "Maison FG",
+      "lang": [
+        "法语",
+        "英语"
+      ],
+      "timezone": "Europe/Paris",
+      "logo": "FG_Hits.png",
+      "stream_url": "https://stream.rcs.revma.com/mxfbr0dusd3vv",
+      "stream_kind": "token_url",
+      "default_program": "FG DJ Radio",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://www.radiofg.com/pages/grille-des-programmes-fg",
+      "ignore_icy": true
     }
   ]
 }
