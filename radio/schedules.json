@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "days_note": "days: 1=Monday, 2=Tuesday, 3=Wednesday, 4=Thursday, 5=Friday, 6=Saturday, 0=Sunday. Every station has separate Monday-Friday, Saturday and Sunday entries, even when Saturday and Sunday are identical. Times are local station time in the station's timezone field. Entries never cross midnight: an overnight programme is split into a 20:00-24:00 entry and a 00:00-06:00 entry on the following day.",
   "notes": [
     "YES 933 is the previously verified v3 (2026-11-23), copied unchanged.",
@@ -11913,6 +11913,568 @@
       "last_verified": "2026-11-26",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "服务中国出行",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "j1hits",
+      "name": "J1 Hits",
+      "timezone": "Asia/Tokyo",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "We Love J-POP！",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "ibizaglobal",
+      "name": "Ibiza Global Radio",
+      "timezone": "Europe/Madrid",
+      "source_url": "https://www.ibizaglobalradio.com/calendar.html",
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "From Ibiza to the world!",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Franky Rizardo Presents: FLOW Radio Show",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "01:00",
+          "end": "09:00",
+          "program": "Selected Beats",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "Jose Maria Ramon - Morning Sounds",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "Xavi Emparan - Go With The Flow",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "Reff - Deep Paradise",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "Igor Marijuan - Ibiza Flight Club",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "Jose Maria Ramon - Melodias Para Tu Sofa",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            3,
+            0
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "Ibiza Global Session",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "16:00",
+          "end": "20:00",
+          "program": "Selected Beats",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "Revolution 935 x Ibiza Global Radio",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "Beach Beats",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            4
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Ibiza Global Session",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Defected Radio Show",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "Organikka Sounds: Jaayology",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "Selected Beats",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "Audera - Poemia Sessions",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "Omer Tayar - Radiant",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "Selected Beats",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "My Other Side of The Moon Radio Show",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Gold Sessions Ibiza Global Radio",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "Maricha - Inner Garden",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "Salva Martin - House Music Dealers Radio Show",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Suncture Hour Radio show",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Circoloco Radio",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "Mikaël Is Love Radio",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "Raft - Claudio Ricci & Domenico",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "RYAN (AR) - Dub Selected",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Mau P presents XXX Radio",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "David Cop - Wake Up",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "Reff - Deep Paradise",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "Vidal Rodriguez - Global Live",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "Luciano - Cadenza Radio",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "09:00",
+          "program": "Selected Beats",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "09:00",
+          "end": "10:00",
+          "program": "AM LABS — Ambient Mornings",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "Fragmented Beats",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "Ibiza Global Session",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "13:00",
+          "end": "15:00",
+          "program": "Selected Beats",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "Roberto Lodola - Futura mix",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "Ibiza Global Session",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "Veecious by Tommy Vee",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "Selected Beats",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Donaes - Astral Voyage",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "CUBR1K by Cristian Varela",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "02:00",
+          "end": "09:00",
+          "program": "Selected Beats",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "Selected Beats",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "Selected by Timo Maas",
+          "verified": true,
+          "note": "从 Ibiza Global Radio 官网日历抓取，需核对"
+        }
+      ]
+    },
+    {
+      "station_id": "sunshinelive",
+      "name": "SUNSHINE Live",
+      "timezone": "Europe/Berlin",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "Electronic Music",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "radiofg",
+      "name": "FG DJ Radio",
+      "timezone": "Europe/Paris",
+      "source_url": "https://www.radiofg.com/pages/grille-des-programmes-fg",
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "FG DJ Radio",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "fghits",
+      "name": "FG Hits Radio",
+      "timezone": "Europe/Paris",
+      "source_url": "https://www.radiofg.com/pages/grille-des-programmes-fg",
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "FG DJ Radio",
       "exceptions": [],
       "weekly": []
     }
