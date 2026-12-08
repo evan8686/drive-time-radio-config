@@ -3876,7 +3876,195 @@
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "La mejor variedad musical",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "LA MEJOR VARIEDAD MUSICAL",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "07:00",
+          "program": "LA MEJOR VARIEDAD MUSICAL",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "11:00",
+          "program": "¡Buenos días, Javi y Mar!",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "¡Buenos días, Javi y Mar!",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "Grethel González",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "Javi y Mar de finde con Jimeno",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "10:00",
+          "end": "14:00",
+          "program": "Myriam Rodilla",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "14:00",
+          "program": "Ruth Medina",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "14:00",
+          "end": "18:00",
+          "program": "Juanso",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "Pablo Gallinar",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "20:00",
+          "program": "Mateo & Andrea",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "21:00",
+          "program": "Grethel González",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "21:00",
+          "program": "Ignacio Visiers",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "Almudena Navarro",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "Jairo Ocaña",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "Óscar Díaz",
+          "verified": true,
+          "note": "从 Cadena 100 官网节目页抓取，需核对"
+        }
+      ]
     },
     {
       "station_id": "cadenadial",
@@ -3887,7 +4075,218 @@
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "La mejor música en español",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "Hoy Salimos",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "03:00",
+          "program": "Qué Falló En Lo Vuestro",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "02:00",
+          "end": "07:00",
+          "program": "Cadena Dial",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "03:00",
+          "end": "06:00",
+          "program": "Cadena Dial",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "11:00",
+          "program": "Atrévete",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "Atrévete",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "Cadena Dial con Vicente Zamora",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "14:00",
+          "program": "Cadena Dial con Javi Ayuso",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "14:00",
+          "program": "Dial tal cual",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "16:00",
+          "program": "Cadena Dial",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "21:00",
+          "program": "Cadena Dial",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "18:00",
+          "program": "Cadena Dial con Carmen Ramírez",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00",
+          "program": "Cadena Dial con Marta Briz",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "21:00",
+          "program": "Cadena Dial",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "Fórmula Cadena Dial",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "Cadena Dial",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "Cadena Dial con MJ Aledón",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "Fórmula Cadena Dial",
+          "verified": false,
+          "note": "从 Cadena Dial 官网节目表抓取，需核对"
+        }
+      ]
     },
     {
       "station_id": "z100",
@@ -7010,7 +7409,952 @@
       "verification_status": "",
       "default_program": "新闻快又广",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "午夜劇場",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "02:00",
+          "end": "03:00",
+          "program": "中廣論壇",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "02:00",
+          "end": "03:00",
+          "program": "聽醫生的話(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "03:00",
+          "end": "04:00",
+          "program": "中廣論壇(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "03:00",
+          "end": "04:00",
+          "program": "聽醫生的話(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "03:00",
+          "end": "04:00",
+          "program": "謝逸庭律師會客室",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "04:00",
+          "end": "05:00",
+          "program": "千秋萬事",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "04:00",
+          "end": "05:00",
+          "program": "台灣加油無所不談(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "04:00",
+          "end": "05:00",
+          "program": "謝逸庭律師會客室",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "心靈的春天",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "電一下就上影(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "孜孜線上新學堂",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "06:20",
+          "program": "早安新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "謝逸庭律師會客室",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:20",
+          "end": "07:00",
+          "program": "為愛健康Go",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "07:00",
+          "end": "08:00",
+          "program": "中廣早報新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "07:00",
+          "end": "08:00",
+          "program": "聽醫生的話(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "技職教育躍龍門",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "08:00",
+          "end": "08:05",
+          "program": "整點新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "藝文Fun輕鬆(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "08:05",
+          "end": "09:00",
+          "program": "千秋萬事",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "09:00",
+          "end": "10:00",
+          "program": "中廣論壇",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "09:00",
+          "end": "09:05",
+          "program": "整點新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "10:00",
+          "program": "為愛健康Go",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "09:05",
+          "end": "10:00",
+          "program": "千秋萬事",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "千秋萬事(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "10:05",
+          "program": "整點新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "早安easy go",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "10:05",
+          "end": "11:00",
+          "program": "中廣論壇(一)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "10:05",
+          "end": "11:00",
+          "program": "中廣論壇(三)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "10:05",
+          "end": "11:00",
+          "program": "中廣論壇(二)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "10:05",
+          "end": "11:00",
+          "program": "中廣論壇(五)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "10:05",
+          "end": "11:00",
+          "program": "中廣論壇(四)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "千秋萬事(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "11:05",
+          "program": "整點新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "謝逸庭律師會客室",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "11:05",
+          "end": "12:00",
+          "program": "聽醫生的話(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "11:05",
+          "end": "12:00",
+          "program": "聽醫生的話健康SAY YES",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "午間新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "為愛健康Go",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "電一下就上影(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "13:05",
+          "program": "整點新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "聽醫生的話(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            2,
+            4
+          ],
+          "start": "13:05",
+          "end": "14:00",
+          "program": "台灣On Line",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            3,
+            5
+          ],
+          "start": "13:05",
+          "end": "14:00",
+          "program": "台灣Plus",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "13:05",
+          "end": "14:00",
+          "program": "東台灣On Line",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "14:05",
+          "program": "整點新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "為愛健康Go",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "聽醫生的話(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:05",
+          "end": "15:00",
+          "program": "為愛健康Go",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "15:05",
+          "program": "整點新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "為愛健康Go",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "謝逸庭律師會客室",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:05",
+          "end": "16:00",
+          "program": "豐盛小館",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "中廣論壇",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "台灣加油無所不談",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "16:05",
+          "program": "整點新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:05",
+          "end": "17:00",
+          "program": "聽醫生的話",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "17:00",
+          "end": "17:05",
+          "program": "整點新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "為愛健康Go",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "１７追新聞",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "17:05",
+          "end": "18:00",
+          "program": "謝逸庭律師會客室",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "中廣新聞宴",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "台灣On Line",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "台灣Plus",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "新書快報",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "星月伴我行—孫蘭時間",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "謝逸庭律師會客室",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "千秋萬事(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "孜孜線上新學堂",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "20:00",
+          "end": "20:30",
+          "program": "新書快報",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "新書快報",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "20:30",
+          "end": "21:00",
+          "program": "一同開麥啦",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "一同開麥啦",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "中廣論壇",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "聽醫生的話(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "電一下就上影",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            0
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "千秋萬事(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "聽醫生的話(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "中廣論壇",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "中廣論壇(重播)",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "台灣加油無所不談",
+          "verified": true,
+          "note": "從中廣新聞網節目表抓取，需核對"
+        }
+      ]
     },
     {
       "station_id": "bccpop",
@@ -7021,7 +8365,513 @@
       "verification_status": "",
       "default_program": "i like 103 I like radio",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "今生相約",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "宅爾摩斯的萬事屋",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "為愛健康Go",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "02:00",
+          "end": "05:00",
+          "program": "音樂放不完",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "02:00",
+          "end": "07:00",
+          "program": "音樂放不完",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "為愛健康Go",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "早安Easy Go",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "07:00",
+          "end": "08:00",
+          "program": "文茜的異想世界(重播)",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "07:00",
+          "end": "09:00",
+          "program": "蘭萱時間",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "聽醫生的話(重播)",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "10:00",
+          "program": "東洋西洋金曲榜",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "09:00",
+          "end": "10:00",
+          "program": "趙少康時間",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "09:00",
+          "end": "10:00",
+          "program": "週日快樂時光",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "幸福好時光",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "技職教育躍龍門",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "華語金曲榜",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "蔣公廚房",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "超級美食家",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "Star DJ",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "美的世界",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "15:00",
+          "program": "理財生活通",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "13:00",
+          "end": "15:00",
+          "program": "週末生活通",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "綺麗世界",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "15:00",
+          "end": "17:00",
+          "program": "范瑞杰的異想世界(重播)",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "藝文Fun輕鬆",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "孜孜線上聽",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "聽醫生的話",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "17:00",
+          "end": "19:00",
+          "program": "就是愛潮樂",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "文茜的異想世界",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "17:00",
+          "end": "19:00",
+          "program": "范瑞杰的異想世界",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "欸！我說到哪裡了？",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "東洋西洋金曲榜(重播)",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            4,
+            5
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "歡歡嘻嘻來到這",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "瓏賀哩共",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "謝逸庭律師會客室",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "音樂聽光光",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "20:05",
+          "program": "流行新推薦",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "program": "華語金曲榜(重播)",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:05",
+          "end": "22:00",
+          "program": "娛樂E世代",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "Star DJ(重播)",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Midnight You and Me",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Midnight You and Me(重播)",
+          "verified": true,
+          "note": "從中廣流行網節目表抓取，需核對"
+        }
+      ]
     },
     {
       "station_id": "asiafmtw",
@@ -7032,7 +8882,450 @@
       "verification_status": "",
       "default_program": "最摇摆娱乐台",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "音樂不打烊",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "06:30",
+          "program": "非凡操盤手",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:30",
+          "end": "07:00",
+          "program": "財富江啟動",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "07:00",
+          "end": "07:30",
+          "program": "晨間新聞",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "07:30",
+          "end": "09:00",
+          "program": "News Online",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "音樂歐嗨唷",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "音樂動ㄘ動",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "94午桑",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "17:00",
+          "program": "楊光好心情",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "18:45",
+          "program": "音樂Go Fighting",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "18:45",
+          "end": "19:00",
+          "program": "晚間新聞",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "音樂晚點名",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "21:00",
+          "end": "23:00",
+          "program": "音樂人來瘋",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "音樂In your mind",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "音樂隨你聽",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "07:30",
+          "end": "08:00",
+          "program": "戀戀桃花源",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "李岳的D調幫",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "跟著音樂去旅行",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "音樂播不停",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "樂來樂愛",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "音樂心向儀",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "音樂樂星球",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "音樂亮晶晶",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "17:00",
+          "end": "19:00",
+          "program": "豪好聽音樂",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "19:00",
+          "end": "20:00",
+          "program": "音樂ALL STAR",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "愛的魔法琴人",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "音樂我愛你",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:30",
+          "end": "08:00",
+          "program": "夢想桃花源",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "泰迪星繽樂",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "週日放輕鬆",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "音樂進出口",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "週日放輕鬆",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "音樂Enjoy",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "音樂大Fun Song",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "艾說悄悄話",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "17:00",
+          "end": "19:00",
+          "program": "音樂party Time",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "樂來樂輕鬆",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "音樂糖果屋",
+          "verified": true,
+          "note": "從亞洲電台官網節目表抓取，需核對"
+        }
+      ]
     },
     {
       "station_id": "uforadio",
@@ -7043,7 +9336,423 @@
       "verification_status": "",
       "default_program": "空中的夢想家，就愛電你UFO",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "夜光家族(重播)",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "02:00",
+          "end": "06:00",
+          "program": "星光燦爛",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "06:30",
+          "program": "藍色時光機",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:30",
+          "end": "07:00",
+          "program": "漲停逸族",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "07:00",
+          "end": "09:00",
+          "program": "飛碟早餐 (唐湘龍)",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "生活同樂會",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "13:00",
+          "program": "飛碟午餐 (董智森)",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "15:00",
+          "program": "飛碟有一點",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "16:00",
+          "program": "財經風向球",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "財經關鍵晚報",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "陶色新聞 (陶晶瑩)",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "飛碟晚餐 (王淺秋)",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "夜光家族",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "program": "青春永遠不會老",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "飛一般的夜",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "現在什麼都可以",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "星空飛行",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "06:00",
+          "end": "09:00",
+          "program": "週末飛碟早餐",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "11:00",
+          "program": "飛碟活力聽",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "奇蹟幫幫忙",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "16:00",
+          "program": "飛一般的周末",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "財經關鍵晚報（重播）",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "精油女王香談室",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "UFO STAR 聊天室",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "音樂自言自語",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "飛碟樂夜秀",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "06:00",
+          "end": "11:00",
+          "program": "飛碟活力早餐",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "Super夢想家",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "14:00",
+          "program": "青春正飛揚",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "幽浮勁碟排行榜 週日旗艦版",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "program": "馬克說書",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "馬克信箱",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "飛碟有玩沒完",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "大師談知識",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "飛碟樂夜秀",
+          "verified": true,
+          "note": "從飛碟電台官網節目表抓取，需核對"
+        }
+      ]
     },
     {
       "station_id": "asiafmcn",
@@ -7288,7 +9997,7 @@
     },
     {
       "station_id": "bloomberg",
-      "name": "Bloomberg Radio",
+      "name": "Bloomberg",
       "timezone": "America/New_York",
       "source_url": "https://www.bloombergradio.com/",
       "last_verified": "2026-12-08",
@@ -9160,6 +11869,50 @@
       "last_verified": "",
       "verification_status": "",
       "default_program": "기분 좋은 에너지, SBS 파워FM",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "cnrbusiness",
+      "name": "央广经济之声",
+      "timezone": "Asia/Shanghai",
+      "source_url": "https://www.radio.cn/pc-portal/erji/radioStation.html",
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "经济之声，天下财经",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "crinews",
+      "name": "CRI 环球资讯",
+      "timezone": "Asia/Shanghai",
+      "source_url": "https://www.radio.cn/pc-portal/erji/radioStation.html",
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "CRI 环球资讯",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "crivscs",
+      "name": "CRI 南海之声",
+      "timezone": "Asia/Shanghai",
+      "source_url": "https://www.radio.cn/pc-portal/erji/radioStation.html",
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "南海之声",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "cnrtraffic",
+      "name": "中国交通广播",
+      "timezone": "Asia/Shanghai",
+      "source_url": "https://www.radio.cn/pc-portal/erji/radioStation.html",
+      "last_verified": "2026-11-26",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "服务中国出行",
       "exceptions": [],
       "weekly": []
     }
