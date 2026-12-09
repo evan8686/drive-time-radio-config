@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "repo": "evan8686/drive-time-radio-config",
   "source": "upload.xlsx Sheet1, 12 stations",
   "stations_url": "https://raw.githubusercontent.com/evan8686/drive-time-radio-config/main/radio/stations.json",
@@ -1036,7 +1036,7 @@
     },
     {
       "id": "ibizaglobal",
-      "name": "Ibiza Global Radio",
+      "name": "Ibiza Global",
       "categories": [
         "音乐",
         "外语"
@@ -1124,6 +1124,112 @@
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.radiofg.com/pages/grille-des-programmes-fg",
       "ignore_icy": true
+    },
+    {
+      "id": "klassikradio",
+      "name": "Klassik Radio",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "德国",
+      "genre": "古典音乐",
+      "broadcaster": "Klassik Radio AG",
+      "lang": [
+        "德语"
+      ],
+      "timezone": "Europe/Berlin",
+      "logo": "klassik-radio.png",
+      "stream_url": "https://klassikr.streamabc.net/klr-krdnational-aac-128-3888428",
+      "stream_kind": "direct_aac",
+      "default_program": "Klassik古典音乐广播",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": null
+    },
+    {
+      "id": "klaviersolo",
+      "name": "Klassik Piano",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "德国",
+      "genre": "放松音乐",
+      "broadcaster": "Klassik Radio AG",
+      "lang": [
+        "德语",
+        "英语"
+      ],
+      "timezone": "Europe/Berlin",
+      "logo": "klassik-radio.png",
+      "stream_url": "https://klassikr.streamabc.net/klassikr-piano-aac-128-2667054",
+      "stream_kind": "direct_aac",
+      "default_program": "Klassik古典音乐广播",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": null
+    },
+    {
+      "id": "kexp",
+      "name": "KEXP",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "美国",
+      "genre": "另类独立音乐",
+      "broadcaster": "Friends of KEXP",
+      "lang": [
+        "英语"
+      ],
+      "timezone": "America/Los_Angeles",
+      "logo": "kexp.png",
+      "stream_url": "https://kexp.streamguys1.com/kexp160.aac",
+      "stream_kind": "direct_aac",
+      "default_program": "WHERE THE MUSIC MATTERS",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://www.kexp.org/schedule/"
+    },
+    {
+      "id": "amazingradiouk",
+      "name": "Amazing Radio",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "英国",
+      "genre": "小众音乐",
+      "broadcaster": "Amazing Media Group",
+      "lang": [
+        "英语"
+      ],
+      "timezone": "Europe/London",
+      "logo": "amazingradio.png",
+      "stream_url": "https://stream5.amazingradio.com:8443/stream.mp3?redirected=1",
+      "stream_kind": "direct_mp3",
+      "default_program": "Amazing Radio",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": null
+    },
+    {
+      "id": "thecurrent",
+      "name": "The Current",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "美国",
+      "genre": "小众音乐",
+      "broadcaster": "Minnesota Public Radio",
+      "lang": [
+        "英语"
+      ],
+      "timezone": "America/Chicago",
+      "logo": "The_Current.png",
+      "stream_url": "https://hls.stream.publicradio.org/current-hls/playlist.m3u8",
+      "stream_kind": "token_hls",
+      "default_program": "Great Music Lives Here",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": null
     }
   ]
 }
