@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "days_note": "days: 1=Monday, 2=Tuesday, 3=Wednesday, 4=Thursday, 5=Friday, 6=Saturday, 0=Sunday. Every station has separate Monday-Friday, Saturday and Sunday entries, even when Saturday and Sunday are identical. Times are local station time in the station's timezone field. Entries never cross midnight: an overnight programme is split into a 20:00-24:00 entry and a 00:00-06:00 entry on the following day.",
   "notes": [
     "YES 933 is the previously verified v3 (2026-11-23), copied unchanged.",
@@ -11929,10 +11929,10 @@
     },
     {
       "station_id": "ibizaglobal",
-      "name": "Ibiza Global Radio",
+      "name": "Ibiza Global",
       "timezone": "Europe/Madrid",
       "source_url": "https://www.ibizaglobalradio.com/calendar.html",
-      "last_verified": "2026-11-26",
+      "last_verified": "",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "From Ibiza to the world!",
       "exceptions": [],
@@ -12461,11 +12461,232 @@
       "name": "FG DJ Radio",
       "timezone": "Europe/Paris",
       "source_url": "https://www.radiofg.com/pages/grille-des-programmes-fg",
-      "last_verified": "",
+      "last_verified": "2026-12-10",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "FG DJ Radio",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00",
+          "program": "FG. Feel Good",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "17:00",
+          "program": "FG. Future Good Music",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "20:00",
+          "program": "Happy Hour FG.",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "23:00",
+          "program": "Starter FG.",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "FG. Lounge",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "20:00",
+          "program": "FG. Future Good Music",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:00",
+          "end": "14:00",
+          "program": "FG. Lounge",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "14:00",
+          "end": "20:00",
+          "program": "FG. Future Good Music",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "20:00",
+          "end": "22:30",
+          "program": "FG. Lounge",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "FG French Touch",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "FG Chic",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "start": "02:00",
+          "end": "05:00",
+          "program": "FG. Backstage",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            4,
+            5,
+            6
+          ],
+          "start": "00:00",
+          "end": "05:00",
+          "program": "FG Mix",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "FG Chic",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "02:00",
+          "end": "04:00",
+          "program": "FG. Backstage",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "FG DJ Radio",
+          "verified": true
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "05:00",
+          "end": "07:00",
+          "program": "FG DJ Radio",
+          "verified": true
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "22:30",
+          "end": "23:00",
+          "program": "FG DJ Radio",
+          "verified": true
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "04:00",
+          "end": "07:00",
+          "program": "FG DJ Radio",
+          "verified": true
+        }
+      ]
     },
     {
       "station_id": "fghits",
@@ -12475,6 +12696,423 @@
       "last_verified": "",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "FG DJ Radio",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "klassikradio",
+      "name": "Klassik Radio",
+      "timezone": "Europe/Berlin",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "Klassik古典音乐广播",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "klaviersolo",
+      "name": "Klassik Piano",
+      "timezone": "Europe/Berlin",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "Klassik古典音乐广播",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "kexp",
+      "name": "KEXP",
+      "timezone": "America/Los_Angeles",
+      "source_url": "https://www.kexp.org/schedule/",
+      "last_verified": "2026-12-10",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "WHERE THE MUSIC MATTERS",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Midnight in a Perfect World",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "Seek and Destroy",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Street Sounds",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Variety Mix",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "Jazz Theatre",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "01:00",
+          "end": "03:00",
+          "program": "Mechanical Breakdown",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "01:00",
+          "end": "05:00",
+          "program": "Variety Mix",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "02:00",
+          "end": "06:00",
+          "program": "Variety Mix",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "03:00",
+          "end": "05:00",
+          "program": "Variety Mix",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "03:00",
+          "end": "06:00",
+          "program": "Variety Mix",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "05:00",
+          "end": "07:00",
+          "program": "Early",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "90.TEEN",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "06:00",
+          "end": "09:00",
+          "program": "Pacific Notions",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "07:00",
+          "end": "09:00",
+          "program": "Sounds of Survivance",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "The Morning Show",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "12:00",
+          "program": "Positive Vibrations",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "09:00",
+          "end": "12:00",
+          "program": "The Roadhouse",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "13:00",
+          "program": "The Midday Show",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "12:00",
+          "end": "15:00",
+          "program": "Variety Mix",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "16:00",
+          "program": "The Afternoon Show",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6,
+            0
+          ],
+          "start": "15:00",
+          "end": "18:00",
+          "program": "Variety Mix",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00",
+          "program": "Drive Time",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "21:00",
+          "program": "Audioasis",
+          "verified": false,
+          "note": "周六 18:00-21:00 官网同时列出 Bay Area 的 Vinelands，未收录，待确认主频道以哪个为准"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "21:00",
+          "program": "Sunday Soul",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            3
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "Astral Plane",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "Eastern Echoes",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "El Sonido",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "The Continent",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "Wo' Pop",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "Expansions",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "Sonic Reducer",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Street Sounds",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Variety Mix",
+          "verified": false,
+          "note": "从导入数据，需核对"
+        }
+      ]
+    },
+    {
+      "station_id": "amazingradiouk",
+      "name": "Amazing Radio",
+      "timezone": "Europe/London",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "Amazing Radio",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "thecurrent",
+      "name": "The Current",
+      "timezone": "America/Chicago",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "Great Music Lives Here",
       "exceptions": [],
       "weekly": []
     }
