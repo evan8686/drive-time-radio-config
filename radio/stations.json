@@ -332,7 +332,7 @@
       "timezone": "Asia/Manila",
       "logo": "Wish1075.png",
       "stream_url": "https://radio.wish1075.com/web/stream/wish.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "Treat yourself to good music",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.wish1075.com/shows",
@@ -795,8 +795,8 @@
       ],
       "timezone": "Asia/Shanghai",
       "logo": "CGTNRadio.png",
-      "stream_url": "https://ytcast2.radio.cn/110/radios/60734/index_60734.m3u8?type=1&key=280a3036a64fc9445c5c7045c6219d1d&time=6b158e79",
-      "stream_kind": "token_hls",
+      "stream_url": "https://sk.cri.cn/am846.m3u8",
+      "stream_kind": "hls",
       "default_program": "CGTN Hear the Difference",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://radio.cgtn.com/shows/22"
@@ -817,7 +817,7 @@
       "timezone": "America/New_York",
       "logo": "Bloomberg_Radio.png",
       "stream_url": "https://29327.live.streamtheworld.com/WBBRAMAAC48RW/CLOUD/HLS/playlist.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "Where the World Turns for Business",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.bloombergradio.com/"
@@ -944,7 +944,7 @@
       "timezone": "Asia/Shanghai",
       "logo": "CNRBusiness.png",
       "stream_url": "http://ngcdn002.cnr.cn/live/jjzs/index.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "经济之声，天下财经",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
@@ -965,7 +965,7 @@
       "timezone": "Asia/Shanghai",
       "logo": "CRINews.png",
       "stream_url": "http://sk.cri.cn/hyhq.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "CRI 环球资讯",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
@@ -987,7 +987,7 @@
       "timezone": "Asia/Shanghai",
       "logo": "CRIVSCS.png",
       "stream_url": "http://sk.cri.cn/nhzs.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "南海之声",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
@@ -1008,7 +1008,7 @@
       "timezone": "Asia/Shanghai",
       "logo": "CNRTraffic.png",
       "stream_url": "http://ngcdn001.cnr.cn/live/gsgljtgb/index.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "服务中国出行",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
@@ -1226,7 +1226,7 @@
       "timezone": "America/Chicago",
       "logo": "The_Current.png",
       "stream_url": "https://hls.stream.publicradio.org/current-hls/playlist.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "Great Music Lives Here",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": null
