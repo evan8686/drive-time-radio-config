@@ -267,7 +267,7 @@
       "timezone": "Europe/London",
       "logo": "BBC_Radio_1.png",
       "stream_url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=320000.norewind.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "The biggest new pop & all-day vibes.",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.bbc.co.uk/schedules/p00fzl86"
@@ -459,7 +459,7 @@
       "timezone": "Asia/Shanghai",
       "logo": "CNRNatinal.png",
       "stream_url": "https://ngcdn001.cnr.cn/live/zgzs/index.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "中国之声，此时此刻",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
@@ -480,7 +480,7 @@
       "timezone": "Asia/Shanghai",
       "logo": "CNRMusicRadio.png",
       "stream_url": "http://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "我要我的音乐",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.radio.cn/pc-portal/erji/radioStation.html"
@@ -522,7 +522,7 @@
       "timezone": "Asia/Hong_Kong",
       "logo": "Metro_Info.png",
       "stream_url": "https://1603884249.rsc.cdn77.org/1603884249/index.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "沿途有我 陪您一起过",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.metroradio.com.hk/MetroInfo/Program/Schedule/Default2024.aspx#"
@@ -543,7 +543,7 @@
       "timezone": "Asia/Hong_Kong",
       "logo": "Metro_Finance.png",
       "stream_url": "https://1716664847.rsc.cdn77.org/1716664847/index.m3u8",
-      "stream_kind": "token_hls",
+      "stream_kind": "hls",
       "default_program": "一路理财 一路生活",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": "https://www.metroradio.com.hk/MetroFinance/Multimedia/ProgramTimeTable2024.aspx#"
@@ -1140,8 +1140,8 @@
       ],
       "timezone": "Europe/Berlin",
       "logo": "klassik-radio.png",
-      "stream_url": "https://klassikr.streamabc.net/klr-krdnational-aac-128-3888428",
-      "stream_kind": "direct_aac",
+      "stream_url": "https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3",
+      "stream_kind": "direct_mp3",
       "default_program": "Klassik古典音乐广播",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": null
