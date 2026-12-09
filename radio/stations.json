@@ -1230,6 +1230,27 @@
       "default_program": "Great Music Lives Here",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": null
+    },
+    {
+      "id": "somafmindie",
+      "name": "SomaFM Indie",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "美国",
+      "genre": "小众音乐",
+      "broadcaster": "SomaFM",
+      "lang": [
+        "英语"
+      ],
+      "timezone": "America/Los_Angeles",
+      "logo": "somaindie.png",
+      "stream_url": "https://ice1.somafm.com/indiepop-128-aac",
+      "stream_kind": "direct_aac",
+      "default_program": "Indie Pop Rocks!",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": null
     }
   ]
 }
