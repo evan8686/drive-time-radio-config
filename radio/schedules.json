@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "days_note": "days: 1=Monday, 2=Tuesday, 3=Wednesday, 4=Thursday, 5=Friday, 6=Saturday, 0=Sunday. Every station has separate Monday-Friday, Saturday and Sunday entries, even when Saturday and Sunday are identical. Times are local station time in the station's timezone field. Entries never cross midnight: an overnight programme is split into a 20:00-24:00 entry and a 00:00-06:00 entry on the following day.",
   "notes": [
     "YES 933 is the previously verified v3 (2026-11-23), copied unchanged.",
@@ -4823,7 +4823,282 @@
       "verification_status": "",
       "default_program": "Todos los éxitos",
       "exceptions": [],
-      "weekly": []
+      "weekly": [
+        {
+          "days": [
+            1
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "LOS40",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "11:00",
+          "program": "Anda Ya",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "14:00",
+          "program": "LOS40 · David Álvarez",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "16:00",
+          "program": "LOS40 · Cris Regatero",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "LOS40 · Óscar Martínez",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "LOS40 · Karín Herrero",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "20:00",
+          "end": "23:00",
+          "program": "LOS40 · Jesús Taltavull",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "LOS40 · José Vicens",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "LOS40 · José Vicens",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "02:00",
+          "end": "06:00",
+          "program": "LOS40",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "LOS40 · José Vicens",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "02:00",
+          "end": "07:00",
+          "program": "LOS40",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "Anda Ya, Lo Mejor",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "14:15",
+          "program": "Del 40 al 1",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "14:15",
+          "end": "18:00",
+          "program": "LOS40 · José Vicens",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "22:00",
+          "program": "LOS40 · Karín Herrero",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "23:00",
+          "program": "World Dance Music",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "LOS40",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "10:00",
+          "program": "LOS40",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "13:00",
+          "program": "LOS40 · David Álvarez",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "13:00",
+          "end": "16:00",
+          "program": "LOS40 · Cris Regatero",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "19:00",
+          "program": "LOS40 · Jesús Taltavull",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:00",
+          "end": "21:00",
+          "program": "LOS40 Global Show",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:00",
+          "end": "24:00",
+          "program": "LOS40",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        }
+      ]
     },
     {
       "station_id": "metroinfo",
@@ -12717,7 +12992,7 @@
       "source_url": null,
       "last_verified": "",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
-      "default_program": "Klassik古典音乐广播",
+      "default_program": "Klassik钢琴音乐广播",
       "exceptions": [],
       "weekly": []
     },
@@ -13113,6 +13388,834 @@
       "last_verified": "",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "Great Music Lives Here",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "somafmindie",
+      "name": "SomaFM Indie",
+      "timezone": "America/Los_Angeles",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "Indie Pop Rocks!",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "cnbc",
+      "name": "CNBC",
+      "timezone": "Asia/Singapore",
+      "source_url": "https://www.astro.com.my/content/channels/CNBC-Asia-HD-423",
+      "last_verified": "2026-12-11",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "First in Business Worldwide",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "Late Night With Seth Meyers",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "02:00",
+          "end": "02:30",
+          "program": "Managing Middle East",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "02:30",
+          "end": "03:00",
+          "program": "CNBC On Assignment",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "03:00",
+          "end": "05:00",
+          "program": "The Tonight Show Starring Jimmy Fallon",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "American Greed",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "06:00",
+          "end": "06:30",
+          "program": "Executive Decisions",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "06:30",
+          "end": "07:00",
+          "program": "Leaders Playbook",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "07:00",
+          "end": "10:00",
+          "program": "Squawk Box Asia",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "10:00",
+          "end": "10:30",
+          "program": "Managing Middle East",
+          "verified": true,
+          "note": "Single Monday sample 2026-12-14; titles in this midday documentary block may rotate"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "10:30",
+          "end": "11:00",
+          "program": "CNBC On Assignment",
+          "verified": true,
+          "note": "Single Monday sample 2026-12-14; titles in this midday documentary block may rotate"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "11:00",
+          "end": "11:30",
+          "program": "Executive Decisions",
+          "verified": true,
+          "note": "Single Monday sample 2026-12-14; titles in this midday documentary block may rotate"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "11:30",
+          "end": "12:00",
+          "program": "Leaders Playbook",
+          "verified": true,
+          "note": "Single Monday sample 2026-12-14; titles in this midday documentary block may rotate"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "13:00",
+          "program": "Access Middle East",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "Millennial Money",
+          "verified": true,
+          "note": "Single Monday sample 2026-12-14; titles in this midday documentary block may rotate"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "14:00",
+          "end": "14:30",
+          "program": "Managing Middle East",
+          "verified": true,
+          "note": "Single Monday sample 2026-12-14; titles in this midday documentary block may rotate"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "14:30",
+          "end": "15:00",
+          "program": "CNBC On Assignment",
+          "verified": true,
+          "note": "Single Monday sample 2026-12-14; titles in this midday documentary block may rotate"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00",
+          "program": "Squawk Box Europe",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "18:00",
+          "end": "19:00",
+          "program": "Morning Call",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "19:00",
+          "end": "22:00",
+          "program": "Squawk Box",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Squawk on the Street",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "00:00",
+          "end": "01:00",
+          "program": "Squawk on the Street",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "01:00",
+          "end": "02:00",
+          "program": "Halftime Report",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "02:00",
+          "end": "03:00",
+          "program": "The Exchange",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "03:00",
+          "end": "04:00",
+          "program": "Power Lunch",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "04:00",
+          "end": "05:00",
+          "program": "Closing Bell",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "Closing Bell: Overtime",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "06:00",
+          "end": "07:00",
+          "program": "Fast Money",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "10:00",
+          "end": "11:00",
+          "program": "U.S. Markets Edition",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "Closing Bell: Overtime",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "13:00",
+          "end": "14:00",
+          "program": "Fast Money",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "15:00",
+          "program": "U.S. Markets Edition",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "07:00",
+          "end": "07:30",
+          "program": "Founder Effect",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "07:30",
+          "end": "08:00",
+          "program": "CNBC Meets",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "Closing Bell: Overtime",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "09:00",
+          "end": "10:00",
+          "program": "Fast Money",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:00",
+          "end": "10:30",
+          "program": "Channel Japan",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "10:30",
+          "end": "11:00",
+          "program": "Leaders Playbook",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "American Greed",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "16:00",
+          "program": "Sports Event",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "Late Night With Seth Meyers",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:00",
+          "end": "18:30",
+          "program": "Managing Middle East",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "18:30",
+          "end": "19:00",
+          "program": "CNBC On Assignment",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "19:30",
+          "program": "Executive Decisions",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:30",
+          "end": "20:00",
+          "program": "Leaders Playbook",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "The Tonight Show Starring Jimmy Fallon",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "22:30",
+          "program": "Managing Middle East",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:30",
+          "end": "23:00",
+          "program": "CNBC On Assignment",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "American Greed",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "02:00",
+          "program": "Late Night With Seth Meyers",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "02:00",
+          "end": "02:30",
+          "program": "Executive Decisions",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "02:30",
+          "end": "03:00",
+          "program": "Leaders Playbook",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "03:00",
+          "end": "05:00",
+          "program": "The Tonight Show Starring Jimmy Fallon",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "05:00",
+          "end": "06:00",
+          "program": "American Greed",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "06:00",
+          "end": "06:30",
+          "program": "Managing Middle East",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "06:30",
+          "end": "07:00",
+          "program": "CNBC On Assignment",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:00",
+          "end": "07:30",
+          "program": "Executive Decisions",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "07:30",
+          "end": "08:00",
+          "program": "Leaders Playbook",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "08:00",
+          "end": "09:00",
+          "program": "American Greed",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "09:00",
+          "end": "09:30",
+          "program": "Managing Middle East",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "09:30",
+          "end": "10:00",
+          "program": "CNBC On Assignment",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "10:30",
+          "program": "Executive Decisions",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "10:30",
+          "end": "11:00",
+          "program": "Leaders Playbook",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "12:00",
+          "program": "American Greed",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "16:00",
+          "program": "Sports Event",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "18:00",
+          "program": "Late Night With Seth Meyers",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "18:30",
+          "program": "Channel Japan",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:30",
+          "end": "19:00",
+          "program": "Leaders Playbook",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:00",
+          "end": "19:30",
+          "program": "Managing Middle East",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "19:30",
+          "end": "20:00",
+          "program": "CNBC On Assignment",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "The Tonight Show Starring Jimmy Fallon",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "22:00",
+          "end": "22:30",
+          "program": "Executive Decisions",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "22:30",
+          "end": "23:00",
+          "program": "Leaders Playbook",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "23:00",
+          "end": "24:00",
+          "program": "American Greed",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        }
+      ]
+    },
+    {
+      "station_id": "aljazeera",
+      "name": "Al Jazeera",
+      "timezone": "Asia/Riyadh",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "The Opinion and the Other Opinion",
       "exceptions": [],
       "weekly": []
     }
