@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "repo": "evan8686/drive-time-radio-config",
   "source": "upload.xlsx Sheet1, 12 stations",
   "stations_url": "https://raw.githubusercontent.com/evan8686/drive-time-radio-config/main/radio/stations.json",
@@ -1293,6 +1293,78 @@
       "default_program": "The Opinion and the Other Opinion",
       "default_now_playing": "半岛新闻台电视频道音频",
       "schedule_url": null
+    },
+    {
+      "id": "latinafr",
+      "name": "Latina",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "法国",
+      "genre": "拉丁音乐",
+      "broadcaster": "Groupe 1981",
+      "lang": [
+        "法语",
+        "西班牙语",
+        "葡萄牙语"
+      ],
+      "timezone": "Europe/Paris",
+      "logo": "latinafr.png",
+      "stream_url": "https://start-latina.ice.infomaniak.ch/start-latina-high.mp3",
+      "stream_kind": "direct_mp3",
+      "default_program": "Le Son Latino",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://www.latina.fr/emissions",
+      "ignore_icy": true
+    },
+    {
+      "id": "latinasalsa",
+      "name": "Latina Salsa",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "法国",
+      "genre": "拉丁音乐",
+      "broadcaster": "Groupe 1981",
+      "lang": [
+        "法语",
+        "西班牙语",
+        "葡萄牙语"
+      ],
+      "timezone": "Europe/Paris",
+      "logo": "latinasalsa.png",
+      "stream_url": "https://latinasalsa.ice.infomaniak.ch/latinasalsa.mp3",
+      "stream_kind": "direct_mp3",
+      "default_program": "Le Son Salsa",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": null,
+      "ignore_icy": true
+    },
+    {
+      "id": "latinabachata",
+      "name": "Latina Bachata",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "法国",
+      "genre": "拉丁音乐",
+      "broadcaster": "Groupe 1981",
+      "lang": [
+        "法语",
+        "西班牙语",
+        "葡萄牙语"
+      ],
+      "timezone": "Europe/Paris",
+      "logo": "latinabachata.png",
+      "stream_url": "https://latinabachata.ice.infomaniak.ch/latinabachata.mp3",
+      "stream_kind": "direct_mp3",
+      "default_program": "Le Son Salsa",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": null,
+      "ignore_icy": true
     }
   ]
 }
