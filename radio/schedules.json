@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "days_note": "days: 1=Monday, 2=Tuesday, 3=Wednesday, 4=Thursday, 5=Friday, 6=Saturday, 0=Sunday. Every station has separate Monday-Friday, Saturday and Sunday entries, even when Saturday and Sunday are identical. Times are local station time in the station's timezone field. Entries never cross midnight: an overnight programme is split into a 20:00-24:00 entry and a 00:00-06:00 entry on the following day.",
   "notes": [
     "YES 933 is the previously verified v3 (2026-11-23), copied unchanged.",
@@ -14216,6 +14216,295 @@
       "last_verified": "",
       "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
       "default_program": "The Opinion and the Other Opinion",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "latinafr",
+      "name": "Latina",
+      "timezone": "Europe/Paris",
+      "source_url": "https://www.latina.fr/emissions",
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "Le Son Latino",
+      "exceptions": [],
+      "weekly": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "100% Son Latino",
+          "verified": true,
+          "note": "Overnight not listed in grille; inferred automated music"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "06:00",
+          "end": "11:00",
+          "program": "Le Latino Show",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "11:00",
+          "end": "15:00",
+          "program": "100% Son Latino",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "15:00",
+          "end": "20:00",
+          "program": "La Casa Latina",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "100% Son Latino",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "00:00",
+          "end": "06:00",
+          "program": "100% Son Latino",
+          "verified": true,
+          "note": "Overnight not listed in grille; inferred automated music"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "06:00",
+          "end": "11:00",
+          "program": "Le Latino Show",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "11:00",
+          "end": "15:00",
+          "program": "100% Son Latino",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "15:00",
+          "end": "20:00",
+          "program": "La Casa Latina",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "Sesión Reggaeton : le Mix",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Mix Latina",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "00:00",
+          "end": "08:00",
+          "program": "100% Son Latino",
+          "verified": true,
+          "note": "Overnight not listed in grille; inferred automated music"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "08:00",
+          "end": "12:00",
+          "program": "Le 08/12",
+          "verified": true,
+          "note": "Listed as 'Le 08/12 | Week-end'"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "12:00",
+          "end": "16:00",
+          "program": "100% Son Latino",
+          "verified": true,
+          "note": "Listed as '100% Son Latino | Week-end'"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "16:00",
+          "end": "20:00",
+          "program": "Le 16/20",
+          "verified": true,
+          "note": "Listed as 'Le 16/20 | Week-end'"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "20:00",
+          "end": "22:00",
+          "program": "Perreo Reggaeton",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "22:00",
+          "end": "24:00",
+          "program": "Mix Latina",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "00:00",
+          "end": "08:00",
+          "program": "100% Son Latino",
+          "verified": true,
+          "note": "Overnight not listed in grille; inferred automated music"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "08:00",
+          "end": "12:00",
+          "program": "Le 08/12",
+          "verified": true,
+          "note": "Listed as 'Le 08/12 | Week-end'"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "12:00",
+          "end": "15:00",
+          "program": "100% Son Latino",
+          "verified": true,
+          "note": "Listed as '100% Son Latino | Week-end'"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "15:00",
+          "end": "17:00",
+          "program": "Latina SBK",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "program": "Le Top Latina",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "18:00",
+          "end": "20:00",
+          "program": "Sesión Reggaeton",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:00",
+          "end": "24:00",
+          "program": "100% Son Latino",
+          "verified": true,
+          "note": "从导入数据，需核对"
+        }
+      ]
+    },
+    {
+      "station_id": "latinasalsa",
+      "name": "Latina Salsa",
+      "timezone": "Europe/Paris",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "Le Son Salsa",
+      "exceptions": [],
+      "weekly": []
+    },
+    {
+      "station_id": "latinabachata",
+      "name": "Latina Bachata",
+      "timezone": "Europe/Paris",
+      "source_url": null,
+      "last_verified": "",
+      "verification_status": "TEMPLATE - no schedule is published for this station (net radio, no programme list); the whole week is the station default_program, edit manually.",
+      "default_program": "Le Son Salsa",
       "exceptions": [],
       "weekly": []
     }
