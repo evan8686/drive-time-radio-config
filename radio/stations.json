@@ -1365,6 +1365,29 @@
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": null,
       "ignore_icy": true
+    },
+    {
+      "id": "lamega",
+      "name": "La Mega 97.9",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "美国",
+      "genre": "拉丁音乐",
+      "broadcaster": "西班牙广播系统",
+      "lang": [
+        "西班牙语",
+        "英语"
+      ],
+      "timezone": "America/New_York",
+      "logo": "lamega.png",
+      "stream_url": "https://liveaudio.lamusica.com/NY_WSKQ_icy",
+      "stream_kind": "direct_aac",
+      "default_program": "La Mega se Pega!",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": null,
+      "ignore_icy": true
     }
   ]
 }
