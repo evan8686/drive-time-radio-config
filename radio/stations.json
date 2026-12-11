@@ -1339,8 +1339,7 @@
       "stream_kind": "direct_mp3",
       "default_program": "Le Son Salsa",
       "default_now_playing": "No info 电台未提供该信息",
-      "schedule_url": null,
-      "ignore_icy": true
+      "schedule_url": null
     },
     {
       "id": "latinabachata",
@@ -1363,8 +1362,7 @@
       "stream_kind": "direct_mp3",
       "default_program": "Le Son Salsa",
       "default_now_playing": "No info 电台未提供该信息",
-      "schedule_url": null,
-      "ignore_icy": true
+      "schedule_url": null
     },
     {
       "id": "lamega",
@@ -1386,8 +1384,7 @@
       "stream_kind": "direct_aac",
       "default_program": "La Mega se Pega!",
       "default_now_playing": "No info 电台未提供该信息",
-      "schedule_url": null,
-      "ignore_icy": true
+      "schedule_url": null
     }
   ]
 }
