@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "repo": "evan8686/drive-time-radio-config",
   "source": "upload.xlsx Sheet1, 12 stations",
   "stations_url": "https://raw.githubusercontent.com/evan8686/drive-time-radio-config/main/radio/stations.json",
@@ -1382,9 +1382,74 @@
       "logo": "lamega.png",
       "stream_url": "https://liveaudio.lamusica.com/NY_WSKQ_icy",
       "stream_kind": "direct_aac",
-      "default_program": "La Mega se Pega!",
+      "default_program": "¡La Mega se Pega!",
       "default_now_playing": "No info 电台未提供该信息",
       "schedule_url": null
+    },
+    {
+      "id": "chantefrance",
+      "name": "Chante France",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "法国",
+      "genre": "法语香颂音乐",
+      "broadcaster": "HPI集团",
+      "lang": [
+        "法语"
+      ],
+      "timezone": "Europe/Paris",
+      "logo": "chantefrance.png",
+      "stream_url": "https://chantefrance.ice.infomaniak.ch/chantefrance-320.aac",
+      "stream_kind": "direct_aac",
+      "default_program": "Les plus belles chansons françaises",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://www.chantefrance.com/nos-emissions"
+    },
+    {
+      "id": "mradiofr",
+      "name": "M Radio",
+      "categories": [
+        "音乐",
+        "外语"
+      ],
+      "region": "法国",
+      "genre": "法语香颂音乐",
+      "broadcaster": "Espace集团",
+      "lang": [
+        "法语"
+      ],
+      "timezone": "Europe/Paris",
+      "logo": "mradiofr.png",
+      "stream_url": "https://mfm.ice.infomaniak.ch/mradio-ile-de-france.mp3",
+      "stream_kind": "direct_mp3",
+      "default_program": "Vos plus belles chansons françaises",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://mradio.fr/radio/grille-programme",
+      "ignore_icy": true
+    },
+    {
+      "id": "bbcworldservice",
+      "name": "BBC World Service",
+      "categories": [
+        "外语",
+        "新闻"
+      ],
+      "region": "英国",
+      "genre": "新闻资讯",
+      "broadcaster": "英国广播公司",
+      "lang": [
+        "英语"
+      ],
+      "timezone": "UTC",
+      "logo": "BBC_World_Service.png",
+      "stream_url": "https://as-hls-ww-live.akamaized.net/pool_87948813/live/ww/bbc_world_service/bbc_world_service.isml/bbc_world_service-audio=128000.norewind.m3u8",
+      "stream_kind": "hls",
+      "default_program": "BBC World Service",
+      "default_now_playing": "No info 电台未提供该信息",
+      "schedule_url": "https://www.bbc.co.uk/schedules/p00fzl9p",
+      "ignore_icy": true
     }
   ]
 }
